@@ -1,0 +1,1001 @@
+customer_id,age,gender,city,education_level,department,employment_type,satisfaction,product_category,annual_income,years_experience,purchased
+1,21,Male,Haveri,Master,Sales,Full-time,Low,Keyboard,1002609,24,0
+2,51,Male,Pune,Bachelor,Marketing,Full-time,Medium,Phone,917872,32,1
+3,46,Male,Kolkata,PhD,Sales,Full-time,High,Printer,297364,2,1
+4,36,Male,Kolkata,Bachelor,Sales,Part-time,High,Camera,372550,11,1
+5,36,Male,Pune,High School,Finance,Part-time,Medium,Printer,1144381,9,1
+6,54,Male,Delhi,Master,HR,Full-time,Medium,Phone,1102061,20,1
+7,21,Female,Hyderabad,Bachelor,HR,Full-time,Medium,Headphones,1078957,19,0
+8,47,Male,Chennai,Diploma,Marketing,Contract,Medium,Printer,433414,31,0
+9,26,Male,Pune,Diploma,IT,Part-time,High,Smartwatch,1006103,33,1
+10,22,Female,Haveri,Bachelor,IT,Full-time,Medium,Keyboard,278752,27,0
+11,40,Female,Delhi,High School,Finance,Intern,High,Camera,413496,7,0
+12,59,Male,Hyderabad,Bachelor,Marketing,Part-time,High,Smartwatch,987842,1,1
+13,49,Female,Bengaluru,Diploma,Sales,Intern,Very High,Laptop,1179470,32,1
+14,50,Female,Pune,Bachelor,Sales,Intern,Medium,Phone,1241705,33,1
+15,48,Female,Chennai,Bachelor,Sales,Contract,Low,Headphones,1770759,9,0
+16,51,Female,Chennai,Bachelor,IT,Contract,Medium,Headphones,1563719,1,1
+17,40,Female,Hyderabad,Bachelor,HR,Full-time,Medium,Keyboard,795240,24,1
+18,23,Male,Mumbai,High School,IT,Full-time,Medium,Monitor,1448194,21,0
+19,54,Female,Hyderabad,Bachelor,Marketing,Full-time,High,Phone,334945,31,0
+20,37,Male,Pune,Bachelor,Marketing,Contract,Medium,Camera,1568730,20,1
+21,39,Male,Delhi,Bachelor,HR,Full-time,Low,Headphones,806363,27,1
+22,33,Female,Mumbai,High School,HR,Contract,Medium,Phone,1411312,28,1
+23,25,Female,Chennai,High School,HR,Full-time,High,Printer,1752425,0,1
+24,57,Male,Mumbai,Diploma,Operations,Full-time,Very High,Camera,1319248,5,1
+25,51,Female,Delhi,Bachelor,Finance,Full-time,High,Laptop,1670796,28,1
+26,45,Female,,Bachelor,Marketing,Full-time,High,Headphones,196422,6,1
+27,35,Male,Bengaluru,Master,Finance,Full-time,High,Monitor,456297,7,1
+28,53,Other,Pune,Bachelor,Marketing,Full-time,High,Smartwatch,1194286,27,1
+29,41,Male,Mumbai,Bachelor,Sales,Contract,Medium,Smartwatch,1055753,7,1
+30,37,Female,Kolkata,Bachelor,HR,Full-time,High,Phone,375180,5,1
+31,37,Male,Pune,High School,Operations,Full-time,High,Tablet,1343757,0,1
+32,27,Male,Delhi,Bachelor,Marketing,Full-time,Medium,Mouse,275040,16,0
+33,21,Female,Hyderabad,Bachelor,Marketing,Full-time,High,Printer,1785044,22,0
+34,41,Male,Bengaluru,Bachelor,Operations,Full-time,High,Phone,433387,26,0
+35,56,Female,Bengaluru,High School,HR,Part-time,High,Headphones,901661,32,1
+36,20,Female,Kolkata,Master,IT,Contract,Low,Phone,1513734,23,0
+37,54,Male,Haveri,PhD,Sales,Full-time,High,Headphones,1012745,27,1
+38,53,Female,Mumbai,High School,HR,Full-time,Very High,Phone,1385036,7,1
+39,29,Female,,Bachelor,Finance,Full-time,Medium,Printer,1319909,12,1
+40,45,Male,Mumbai,Master,HR,Full-time,Medium,Camera,1717012,10,1
+41,25,Other,Chennai,Bachelor,Finance,Contract,Low,Printer,931599,2,1
+42,50,Male,Delhi,Master,Finance,Full-time,Low,Headphones,1765942,34,0
+43,48,Male,Delhi,Bachelor,Finance,Contract,Very High,Tablet,1017156,8,1
+44,33,Other,Hyderabad,Master,Marketing,Full-time,High,Tablet,1627120,16,1
+45,20,Female,Mumbai,PhD,Sales,Full-time,Medium,Tablet,1366878,12,1
+46,59,Female,Kolkata,High School,Finance,Full-time,Medium,Headphones,395340,1,1
+47,37,Female,Pune,Bachelor,IT,Full-time,Very High,Headphones,1222683,32,1
+48,56,Female,Haveri,Bachelor,Sales,Intern,Medium,Printer,1602980,7,1
+49,47,Male,Mumbai,Diploma,HR,Full-time,High,Laptop,387968,3,1
+50,51,Female,Pune,Bachelor,HR,Contract,Medium,Tablet,1538592,12,1
+51,50,Female,Haveri,PhD,Finance,Contract,Low,Keyboard,350812,5,0
+52,26,Female,Mumbai,High School,IT,Full-time,High,Mouse,1591159,35,1
+53,33,Female,Haveri,Bachelor,Finance,Full-time,Low,Mouse,1458032,6,0
+54,38,Male,Delhi,Master,HR,Full-time,High,Smartwatch,425730,10,1
+55,39,Female,Haveri,Bachelor,Operations,Full-time,Medium,Phone,1356871,9,0
+56,19,Female,Chennai,Bachelor,Operations,Contract,High,Phone,369202,0,0
+57,41,Female,Haveri,PhD,IT,Full-time,High,Phone,1100213,0,1
+58,24,Male,Mumbai,Bachelor,Sales,Intern,High,Mouse,1676571,18,0
+59,49,Male,Chennai,Diploma,Sales,Part-time,Low,Keyboard,513661,8,0
+60,47,Male,Delhi,High School,Finance,Full-time,High,Keyboard,461599,3,1
+61,57,Female,Mumbai,PhD,Finance,Part-time,Very High,Monitor,865066,10,1
+62,50,Female,Delhi,Diploma,Marketing,Full-time,Medium,Smartwatch,777167,9,0
+63,33,Male,Chennai,Bachelor,Finance,Contract,Medium,Headphones,258523,15,0
+64,59,Male,Mumbai,High School,IT,Full-time,High,Keyboard,918695,35,1
+65,35,Male,Pune,Bachelor,Finance,Intern,Medium,Keyboard,600470,11,0
+66,32,Male,Hyderabad,Master,HR,Contract,High,Camera,381597,25,1
+67,56,Male,Haveri,Bachelor,Finance,Contract,High,Keyboard,627177,27,1
+68,33,Female,Pune,PhD,HR,Full-time,Low,Smartwatch,213427,1,0
+69,21,Female,Mumbai,Diploma,IT,Contract,High,Headphones,1662366,18,0
+70,38,Male,Bengaluru,Bachelor,Operations,Full-time,High,Keyboard,1790427,16,1
+71,52,Female,Chennai,Master,IT,Contract,Medium,Smartwatch,775550,18,1
+72,26,Male,Chennai,Bachelor,Marketing,Full-time,Very High,Monitor,1600185,6,1
+73,37,Male,Mumbai,Bachelor,Marketing,Full-time,Medium,Headphones,927381,16,1
+74,23,Male,Haveri,Master,Sales,Full-time,Medium,Tablet,1657988,4,0
+75,47,Male,Hyderabad,Bachelor,Operations,Full-time,Very High,Tablet,460473,34,1
+76,38,Male,Pune,Bachelor,IT,Full-time,Medium,Printer,640992,21,0
+77,32,Male,Bengaluru,PhD,HR,Contract,High,Headphones,1378519,1,1
+78,27,Male,Haveri,Diploma,HR,Full-time,Low,Smartwatch,536564,18,0
+79,42,Male,Mumbai,Bachelor,Sales,Contract,High,Monitor,1514134,33,1
+80,46,Female,Chennai,High School,Sales,Full-time,Low,Laptop,869904,26,1
+81,58,Male,Chennai,Bachelor,Operations,Contract,High,Laptop,834312,9,1
+82,36,Male,Haveri,Diploma,Finance,Contract,High,Mouse,914377,32,1
+83,24,Female,Delhi,Bachelor,HR,Full-time,Very High,Printer,1472542,6,1
+84,53,Female,Mumbai,Diploma,Operations,Part-time,Very High,Camera,189071,8,1
+85,45,Male,Delhi,Bachelor,Marketing,Contract,High,Laptop,1396117,5,1
+86,48,Male,Delhi,,Marketing,Contract,High,Camera,1442390,33,1
+87,22,Female,Mumbai,Bachelor,Finance,Full-time,High,Headphones,1510262,25,1
+88,31,Female,Mumbai,Bachelor,Finance,Full-time,Very High,Camera,1794601,18,1
+89,51,Female,Mumbai,Master,Finance,Contract,High,Laptop,1447259,24,1
+90,53,Female,Chennai,Bachelor,Marketing,Full-time,Very High,Camera,1036479,9,1
+91,36,Male,Delhi,Bachelor,HR,Contract,Medium,Camera,935109,2,1
+92,52,Female,Chennai,Master,Operations,Full-time,High,Tablet,808979,30,1
+93,54,Female,Pune,Bachelor,HR,Contract,High,Laptop,1519988,34,1
+94,34,Male,Mumbai,Diploma,Finance,Full-time,Medium,Mouse,816258,1,1
+95,56,Female,Kolkata,Master,HR,Full-time,Medium,Monitor,1107680,1,1
+96,30,Female,Haveri,Bachelor,Sales,Intern,Very High,Printer,335645,20,1
+97,28,Male,Mumbai,High School,Marketing,Contract,Medium,Monitor,694063,1,0
+98,47,Male,Delhi,Bachelor,Operations,Contract,Medium,Printer,611182,25,0
+99,45,Other,Mumbai,Diploma,Marketing,Intern,Medium,Phone,884735,34,1
+100,24,Male,Delhi,Diploma,HR,Full-time,Medium,Headphones,993455,10,0
+101,53,Female,Delhi,,,Full-time,High,Keyboard,1340724,10,1
+102,26,Male,Mumbai,Diploma,Operations,Full-time,Very High,Tablet,879594,31,1
+103,52,Male,Bengaluru,Master,Finance,Full-time,Very High,Mouse,423540,12,1
+104,18,Male,Chennai,Master,IT,Full-time,High,Laptop,1062956,8,0
+105,52,Other,Pune,Bachelor,Marketing,Intern,High,Smartwatch,268595,3,0
+106,51,Male,Delhi,Master,Sales,Full-time,Medium,Smartwatch,1555487,30,0
+107,51,Male,Haveri,Master,IT,Full-time,Very High,Printer,1428317,33,1
+108,46,Female,Delhi,PhD,Marketing,Full-time,Medium,Phone,544892,2,0
+109,38,Male,Kolkata,Bachelor,Sales,Full-time,Low,Tablet,606445,28,0
+110,48,Female,Mumbai,Diploma,Sales,Full-time,Very High,Printer,224816,5,1
+111,29,Male,Hyderabad,Bachelor,Operations,Part-time,Very High,Tablet,770343,4,1
+112,51,Male,Haveri,Bachelor,Finance,Full-time,Medium,Keyboard,241925,13,0
+113,41,Other,Bengaluru,Diploma,Finance,Full-time,High,Keyboard,1696885,15,1
+114,37,Other,Kolkata,Bachelor,Sales,Contract,High,Smartwatch,397353,30,1
+115,39,Female,Delhi,High School,HR,Full-time,Medium,Camera,1248186,25,1
+116,42,Male,Chennai,Master,IT,Part-time,Medium,Smartwatch,1104183,5,1
+117,19,Male,Pune,Diploma,Operations,Full-time,Medium,Smartwatch,563712,21,0
+118,24,Female,Pune,High School,HR,Full-time,High,Printer,1489260,31,1
+119,28,Female,Bengaluru,High School,Sales,Full-time,Medium,Tablet,356376,23,0
+120,22,Female,Haveri,Diploma,HR,Intern,High,Phone,1616626,8,1
+121,36,Male,Hyderabad,Bachelor,HR,Part-time,Medium,Tablet,1379358,4,1
+122,46,Male,Kolkata,High School,Sales,Full-time,Very High,Mouse,1208884,16,1
+123,46,Other,Chennai,Bachelor,Marketing,Full-time,High,Tablet,1605049,16,1
+124,38,Female,Hyderabad,Diploma,Finance,Contract,Very High,Smartwatch,833092,12,1
+125,54,Other,Chennai,Bachelor,IT,Part-time,Low,Printer,636253,3,0
+126,42,Female,Kolkata,Bachelor,HR,Full-time,High,Phone,430313,4,1
+127,21,Male,Haveri,Bachelor,IT,Contract,Very High,Tablet,1677479,19,1
+128,50,Female,Kolkata,Bachelor,Operations,Part-time,Medium,Phone,830298,33,1
+129,42,Male,Hyderabad,High School,HR,Part-time,Medium,Mouse,1523614,21,1
+130,45,Male,Haveri,High School,Finance,Full-time,Medium,Mouse,718512,15,1
+131,42,Male,Delhi,Diploma,IT,Full-time,Medium,Monitor,1727099,33,1
+132,41,Male,Chennai,Master,Finance,Intern,Medium,Tablet,1589442,24,1
+133,21,Female,Haveri,PhD,Operations,Full-time,Medium,Printer,679024,25,0
+134,42,Female,Bengaluru,Master,Finance,Full-time,Medium,Printer,968485,20,1
+135,52,Female,Pune,Bachelor,Sales,Full-time,High,Keyboard,1466263,27,1
+136,31,Female,Bengaluru,Bachelor,HR,Full-time,Low,Phone,546437,18,0
+137,43,Male,Hyderabad,Bachelor,IT,Contract,Medium,Monitor,218371,22,0
+138,19,Male,Chennai,Master,Marketing,Full-time,High,Phone,647858,22,0
+139,32,Male,Chennai,Master,IT,Contract,Medium,Camera,1136753,27,1
+140,36,Male,Chennai,Master,Finance,Full-time,Medium,Keyboard,401081,32,0
+141,60,Male,Chennai,Master,HR,Full-time,Medium,Laptop,720096,10,1
+142,27,Male,Chennai,Bachelor,IT,Full-time,Low,Phone,1668109,25,1
+143,29,Female,Chennai,Master,Sales,Contract,High,Keyboard,301625,1,1
+144,35,Female,Hyderabad,Master,Operations,Full-time,Low,Laptop,261560,19,0
+145,60,Male,Haveri,Bachelor,IT,Full-time,Medium,Printer,866642,32,1
+146,54,Male,Hyderabad,Master,Marketing,Contract,Very High,Camera,200810,23,1
+147,19,Female,Pune,High School,Sales,Full-time,Very High,Smartwatch,225067,9,0
+148,28,Male,Haveri,PhD,Marketing,Full-time,Medium,Keyboard,476442,21,1
+149,53,Male,Kolkata,Master,IT,Full-time,Medium,Keyboard,345654,12,0
+150,20,Female,Bengaluru,High School,Operations,Contract,High,Smartwatch,1493616,15,1
+151,54,Female,Pune,Bachelor,IT,Full-time,Very High,Laptop,378780,8,1
+152,30,Male,Mumbai,High School,Operations,Full-time,High,Phone,1028016,22,1
+153,57,Male,Mumbai,Master,Sales,Full-time,Medium,Phone,1322564,7,1
+154,30,Female,Haveri,Master,Finance,Full-time,Medium,Mouse,1193866,15,1
+155,36,Male,Bengaluru,Bachelor,IT,Full-time,Medium,Camera,1239267,33,1
+156,46,Female,Haveri,Master,Sales,Full-time,Very High,Printer,759525,27,1
+157,23,Male,Haveri,High School,IT,Full-time,Very High,Tablet,1619932,14,1
+158,41,Female,Kolkata,Bachelor,Sales,Full-time,Low,Keyboard,291258,34,0
+159,39,Male,Pune,Bachelor,Marketing,Contract,High,Monitor,353852,0,0
+160,51,Female,Haveri,High School,HR,Full-time,Medium,Monitor,1566977,34,1
+161,60,Female,Bengaluru,Bachelor,HR,Full-time,High,Headphones,290726,12,1
+162,46,Male,Kolkata,Diploma,HR,Contract,Very High,Printer,490868,29,1
+163,35,Female,Mumbai,Bachelor,HR,Contract,Medium,Camera,460540,34,0
+164,35,Female,Delhi,Bachelor,IT,Part-time,Low,Smartwatch,233555,21,0
+165,35,Female,Mumbai,Master,HR,Full-time,High,Camera,369548,21,1
+166,53,Male,Chennai,Bachelor,Sales,Full-time,Medium,Smartwatch,1107781,26,1
+167,31,Male,Pune,Master,HR,Full-time,High,Mouse,1251142,8,1
+168,25,Other,Delhi,Bachelor,Marketing,Full-time,Medium,Monitor,314928,6,0
+169,32,Female,Haveri,Bachelor,Marketing,Full-time,Very High,Monitor,1706664,12,1
+170,18,Female,Hyderabad,Bachelor,Marketing,Full-time,Medium,Monitor,335134,17,0
+171,22,Female,Pune,Bachelor,Sales,Full-time,Medium,Headphones,1292953,26,0
+172,21,Male,Kolkata,Diploma,HR,Full-time,Medium,Mouse,1476611,9,0
+173,51,Other,Chennai,Bachelor,Operations,Full-time,Low,Tablet,1023667,20,1
+174,49,Male,Delhi,Diploma,HR,Full-time,Medium,Camera,976408,0,1
+175,47,Male,Kolkata,Bachelor,Finance,Contract,High,Laptop,356672,1,1
+176,37,Female,Hyderabad,Bachelor,Finance,Contract,Medium,Tablet,571243,34,0
+177,48,Male,Hyderabad,Bachelor,Marketing,Full-time,Low,Camera,1557946,30,0
+178,24,Male,Delhi,Master,Sales,Full-time,Medium,Headphones,744775,31,1
+179,56,Female,Mumbai,Diploma,Marketing,Full-time,Low,Mouse,235808,11,0
+180,39,Female,Mumbai,PhD,Operations,Full-time,Very High,Printer,1361371,18,1
+181,58,Female,Mumbai,Master,Finance,Part-time,Very High,Headphones,1287521,24,1
+182,24,Female,Mumbai,PhD,Operations,Full-time,Low,Headphones,287493,9,0
+183,39,Female,Pune,Master,HR,Full-time,High,Printer,262738,26,1
+184,47,Female,Bengaluru,Diploma,Operations,Full-time,High,Monitor,368698,24,1
+185,39,Male,Pune,Bachelor,HR,Full-time,Very High,Tablet,262465,14,1
+186,37,Female,Kolkata,Diploma,Operations,Full-time,Medium,Camera,1178345,15,1
+187,25,Female,Haveri,Master,Finance,Full-time,Medium,Camera,394848,11,0
+188,34,Male,Chennai,Bachelor,Operations,Intern,Medium,Laptop,1163294,28,1
+189,28,Male,Bengaluru,Diploma,IT,Full-time,Very High,Mouse,465345,35,1
+190,30,Male,Haveri,Master,Finance,Full-time,High,Camera,1755389,35,1
+191,47,Female,Bengaluru,High School,Operations,Full-time,High,Tablet,1355993,27,1
+192,45,Male,Pune,Bachelor,IT,Full-time,Medium,Printer,786770,12,1
+193,44,Female,Pune,Master,HR,Full-time,High,Printer,874513,28,1
+194,33,Female,Mumbai,High School,IT,Full-time,Very High,Mouse,285425,8,1
+195,59,Male,Pune,Bachelor,,Contract,Medium,Laptop,268909,32,1
+196,21,Male,Mumbai,Master,Finance,Full-time,High,Headphones,1050811,9,1
+197,32,Male,Mumbai,High School,Sales,Full-time,Medium,Phone,216867,14,0
+198,23,Male,Haveri,Bachelor,HR,Full-time,High,Camera,1214122,3,1
+199,32,Male,Kolkata,Diploma,IT,Full-time,High,Camera,799542,2,1
+200,59,Female,Delhi,Bachelor,HR,Full-time,High,Headphones,406156,14,1
+201,33,Female,Kolkata,High School,Operations,Contract,Very High,Mouse,1047814,19,1
+202,57,Female,Kolkata,Master,Operations,Full-time,Medium,Camera,1075636,0,1
+203,39,Female,Haveri,Master,HR,Full-time,Medium,Headphones,1389006,30,0
+204,48,Male,Mumbai,Diploma,HR,Part-time,Medium,Laptop,500382,4,1
+205,37,Female,Delhi,Bachelor,IT,Full-time,Medium,Tablet,1066749,35,1
+206,29,Male,Pune,Bachelor,Operations,Full-time,Medium,Keyboard,1548463,9,1
+207,50,Male,Kolkata,Master,Marketing,Full-time,Low,Headphones,617385,13,0
+208,59,Male,Haveri,Bachelor,Marketing,Part-time,Medium,Mouse,1532962,5,0
+209,29,Female,Chennai,Diploma,HR,Full-time,Medium,Camera,1351831,29,1
+210,51,Female,Mumbai,High School,Sales,Part-time,Medium,Camera,875999,26,1
+211,29,Other,Kolkata,PhD,IT,Contract,High,Headphones,1610770,2,1
+212,48,Male,Delhi,Bachelor,Marketing,Contract,Medium,Camera,1746124,3,1
+213,51,Male,Delhi,Master,Sales,Intern,High,Laptop,563697,21,1
+214,37,Male,Kolkata,Bachelor,HR,Contract,Very High,Laptop,1767234,31,1
+215,49,Male,Hyderabad,Master,Marketing,Contract,High,Headphones,183909,3,1
+216,29,Female,Delhi,High School,Sales,Contract,Medium,Camera,389386,7,0
+217,21,Male,Bengaluru,High School,Finance,Part-time,Medium,Camera,249944,19,0
+218,22,Female,Chennai,Master,HR,Contract,High,Headphones,775696,3,1
+219,37,Male,Kolkata,PhD,IT,Intern,High,Tablet,1697912,10,1
+220,56,Male,Chennai,Bachelor,Operations,Full-time,Medium,Monitor,1152521,0,1
+221,23,Male,Pune,Bachelor,HR,Part-time,Medium,Printer,1178858,17,0
+222,37,Female,Delhi,Bachelor,HR,Full-time,High,Laptop,317437,25,0
+223,48,Female,Haveri,,Marketing,Contract,Medium,Headphones,1016118,14,1
+224,26,Male,Haveri,Diploma,HR,Full-time,High,Monitor,799902,9,1
+225,49,Female,Hyderabad,Master,Finance,Contract,Low,Monitor,956663,15,1
+226,31,Female,Haveri,Diploma,Marketing,Contract,Medium,Tablet,603099,18,0
+227,52,Female,Hyderabad,Master,Sales,Intern,High,Mouse,506540,5,0
+228,42,Female,Chennai,High School,Sales,Full-time,Medium,Printer,1722322,4,1
+229,41,Female,Pune,High School,IT,Part-time,High,Headphones,1084634,6,1
+230,25,Male,Haveri,Bachelor,Finance,Contract,Medium,Printer,846769,35,1
+231,37,Female,Haveri,Bachelor,Finance,Intern,Medium,Keyboard,299569,26,0
+232,54,Female,Mumbai,Bachelor,Sales,Contract,Very High,Tablet,1415527,4,1
+233,18,Female,Pune,High School,IT,Full-time,Medium,Phone,945577,10,0
+234,50,Female,Bengaluru,PhD,IT,Full-time,Medium,Headphones,806463,14,1
+235,39,Female,Hyderabad,Master,Marketing,Full-time,Very High,Laptop,1260455,6,1
+236,48,Male,Hyderabad,Master,Marketing,Intern,High,Keyboard,393535,30,1
+237,46,Female,Delhi,Diploma,Marketing,Full-time,High,Mouse,1043780,33,1
+238,36,Female,Kolkata,Bachelor,HR,Part-time,Low,Printer,1578306,8,1
+239,31,Female,Kolkata,Bachelor,Operations,Contract,Medium,Mouse,931649,0,1
+240,44,Female,Bengaluru,Bachelor,HR,Full-time,High,Laptop,180675,9,1
+241,24,Female,Mumbai,Bachelor,Sales,Full-time,Medium,Printer,552471,20,0
+242,43,Female,Mumbai,High School,IT,Full-time,Medium,Headphones,270624,29,0
+243,22,Male,Kolkata,Bachelor,Operations,Contract,High,Tablet,990309,12,1
+244,45,Female,Hyderabad,Diploma,HR,Full-time,Medium,Smartwatch,770303,9,1
+245,45,Male,Pune,Bachelor,Marketing,Full-time,Low,Camera,394529,8,0
+246,21,Male,Haveri,Diploma,HR,Part-time,Low,Printer,1292775,0,0
+247,50,Female,Haveri,Diploma,Marketing,Full-time,Medium,Phone,466106,0,1
+248,35,Female,Bengaluru,Bachelor,Finance,Contract,High,Printer,733561,15,1
+249,51,Male,Mumbai,Bachelor,IT,Full-time,Very High,Mouse,1780075,22,1
+250,19,Male,Chennai,Bachelor,HR,Full-time,Low,Laptop,287426,0,0
+251,25,Female,Delhi,Bachelor,Marketing,Full-time,Medium,Keyboard,581284,7,0
+252,39,Female,Pune,Master,HR,Full-time,High,Printer,694901,32,1
+253,26,Female,Mumbai,Bachelor,HR,Full-time,Medium,Smartwatch,1004150,35,1
+254,32,Female,Delhi,Bachelor,Sales,Contract,High,Monitor,576869,23,1
+255,46,Male,Mumbai,PhD,HR,Full-time,Very High,Printer,1751445,18,1
+256,24,Female,Mumbai,Bachelor,IT,Full-time,High,Monitor,188780,20,0
+257,47,Female,Mumbai,Master,Sales,Full-time,Medium,Laptop,1715853,13,1
+258,22,Male,Mumbai,Master,Marketing,Full-time,Very High,Laptop,1046379,7,1
+259,25,Female,Hyderabad,High School,Marketing,Intern,Low,Printer,242019,13,0
+260,43,Female,Chennai,Bachelor,Operations,Full-time,Very High,Smartwatch,368966,25,1
+261,52,Male,Chennai,Master,IT,Intern,High,Tablet,346945,23,1
+262,25,Female,Chennai,PhD,Finance,Full-time,High,Headphones,645744,24,1
+263,30,Female,Pune,Bachelor,,Full-time,Very High,Monitor,719561,21,1
+264,57,Female,Haveri,High School,Operations,Full-time,High,Phone,1218728,2,1
+265,60,Male,Hyderabad,Bachelor,Sales,Full-time,Medium,Mouse,684144,22,0
+266,42,Female,Pune,Diploma,IT,Contract,Medium,Headphones,1354688,31,0
+267,37,Female,Pune,Master,Marketing,Full-time,High,Phone,655950,23,1
+268,32,Female,Pune,Bachelor,IT,Full-time,High,Laptop,606798,20,1
+269,44,Female,Mumbai,Master,HR,Part-time,Medium,Keyboard,626086,8,1
+270,43,Male,Kolkata,Master,Marketing,Part-time,High,Phone,713294,28,1
+271,30,Female,Mumbai,Bachelor,Sales,Intern,High,Headphones,1537139,16,1
+272,18,Male,Chennai,Bachelor,Marketing,Intern,Medium,Printer,579993,9,0
+273,24,Male,Pune,Master,Sales,Part-time,Low,Camera,622681,17,0
+274,59,Male,Chennai,Master,Operations,Contract,Medium,Tablet,1730160,4,1
+275,35,Female,Mumbai,Master,Sales,Contract,Low,Phone,1239065,33,1
+276,38,Male,Kolkata,High School,IT,Full-time,Low,Monitor,488642,25,0
+277,38,Male,,Bachelor,,Part-time,Medium,Headphones,1586450,11,1
+278,51,Female,Mumbai,Diploma,Marketing,Full-time,Low,Laptop,476752,28,0
+279,20,Male,Kolkata,Master,IT,Contract,Medium,Phone,442626,1,0
+280,21,Male,Pune,Bachelor,Finance,Intern,High,Camera,900957,13,1
+281,29,Female,Bengaluru,Bachelor,IT,Full-time,Medium,Phone,1299863,23,1
+282,38,Male,Haveri,Diploma,HR,Contract,Very High,Smartwatch,486676,0,1
+283,46,Female,Kolkata,Bachelor,Sales,Intern,Very High,Phone,1400399,25,1
+284,39,Male,Bengaluru,Master,HR,Full-time,High,Monitor,433867,29,0
+285,36,Other,Chennai,Diploma,Finance,Full-time,Very High,Printer,1446454,21,1
+286,58,Female,Chennai,High School,Operations,Intern,Very High,Monitor,335324,7,1
+287,24,Male,Mumbai,Master,IT,Intern,Medium,Laptop,932382,26,0
+288,42,Female,Mumbai,Master,IT,Full-time,High,Smartwatch,1217078,12,1
+289,41,Male,Mumbai,Diploma,HR,Full-time,Medium,Tablet,610239,26,0
+290,38,Male,Mumbai,Bachelor,Marketing,Part-time,High,Printer,1171573,22,1
+291,52,Female,Chennai,PhD,Finance,Full-time,High,Keyboard,1295612,3,1
+292,29,Female,Chennai,Master,Sales,Full-time,Low,Tablet,1233264,3,0
+293,59,Female,Mumbai,Bachelor,IT,Full-time,Medium,Monitor,822970,0,1
+294,32,Female,Delhi,Bachelor,Marketing,Full-time,Very High,Camera,1432746,2,1
+295,41,Female,Mumbai,Bachelor,IT,Full-time,Medium,Keyboard,1365295,10,1
+296,40,Female,Haveri,High School,Marketing,Part-time,Medium,Laptop,708700,0,1
+297,54,Female,Mumbai,Master,IT,Part-time,Medium,Mouse,1368139,33,1
+298,36,Female,Kolkata,High School,Operations,Contract,High,Headphones,1667847,32,1
+299,30,Male,Hyderabad,High School,HR,Full-time,Very High,Tablet,1503066,6,1
+300,18,Male,Haveri,Master,HR,Full-time,High,Phone,1367792,11,1
+301,33,Male,Pune,PhD,Finance,Full-time,Medium,Mouse,1421758,26,1
+302,53,Female,Delhi,Master,IT,Full-time,Medium,Keyboard,1483628,23,1
+303,18,Male,Hyderabad,Bachelor,IT,Full-time,Low,Phone,648373,20,0
+304,56,Male,Delhi,Bachelor,Sales,Full-time,High,Headphones,1347959,35,1
+305,41,Female,Bengaluru,Bachelor,HR,Full-time,High,Monitor,503068,22,1
+306,24,Female,Delhi,Bachelor,Finance,Full-time,High,Camera,760698,24,1
+307,30,Male,Delhi,Bachelor,Marketing,Part-time,Medium,Phone,1693935,18,0
+308,41,Female,Mumbai,,IT,Part-time,High,Smartwatch,638512,18,1
+309,31,Male,Bengaluru,Bachelor,Finance,Intern,Medium,Smartwatch,1546669,10,0
+310,22,Other,Kolkata,Master,HR,Contract,High,Tablet,864478,18,0
+311,46,Female,Hyderabad,PhD,Finance,Full-time,High,Mouse,519979,33,1
+312,46,Female,Chennai,High School,HR,Full-time,High,Tablet,337189,13,0
+313,23,Other,Kolkata,Bachelor,IT,Full-time,High,Monitor,1068116,4,0
+314,30,Male,Mumbai,Diploma,IT,Full-time,Very High,Mouse,911074,21,1
+315,28,Female,Chennai,Bachelor,Operations,Full-time,Medium,Monitor,1008377,28,1
+316,46,Male,Haveri,Bachelor,IT,Full-time,Low,Monitor,249888,34,0
+317,49,Male,Pune,Diploma,Marketing,Full-time,Medium,Phone,614360,19,1
+318,49,Male,Chennai,Master,Operations,Full-time,High,Phone,186392,28,1
+319,58,Male,Delhi,Bachelor,Finance,Part-time,High,Monitor,670032,9,1
+320,51,Female,Bengaluru,Master,HR,Contract,High,Monitor,1689029,15,1
+321,31,Female,Bengaluru,High School,Marketing,Contract,High,Monitor,426745,15,0
+322,22,Male,Mumbai,High School,Operations,Part-time,Medium,Headphones,1296726,11,0
+323,44,Female,Haveri,Bachelor,IT,Full-time,High,Camera,189363,25,1
+324,57,Male,Pune,High School,Operations,Full-time,High,Laptop,1090192,31,1
+325,59,Male,Chennai,Diploma,Operations,Part-time,Medium,Tablet,1671917,11,1
+326,27,Female,Haveri,PhD,IT,Full-time,Medium,Camera,732585,4,1
+327,28,Male,Mumbai,Diploma,IT,Full-time,Medium,Phone,499401,29,1
+328,19,Female,Mumbai,Diploma,Marketing,Full-time,Medium,Phone,1104272,30,0
+329,24,Male,Chennai,Bachelor,IT,Intern,High,Laptop,631892,33,0
+330,41,Female,Kolkata,Bachelor,Sales,Part-time,Very High,Tablet,1624353,9,1
+331,41,Male,Hyderabad,Bachelor,IT,Full-time,High,Mouse,1555377,25,1
+332,33,Male,Haveri,Bachelor,Marketing,Part-time,Medium,Printer,1236856,25,1
+333,31,Female,Mumbai,Master,HR,Full-time,High,Mouse,1215245,28,1
+334,53,Male,Haveri,Diploma,IT,Full-time,High,Tablet,1156021,29,1
+335,37,Male,Bengaluru,Bachelor,IT,Full-time,Medium,Camera,1371173,34,1
+336,52,Male,Mumbai,Bachelor,HR,Full-time,High,Keyboard,925531,17,1
+337,59,Male,Hyderabad,Master,Sales,Part-time,Low,Smartwatch,1750987,2,1
+338,31,Other,Bengaluru,Bachelor,IT,Full-time,Low,Printer,740029,6,1
+339,26,Female,Haveri,Bachelor,Marketing,Contract,Medium,Printer,194480,31,0
+340,58,Male,Haveri,High School,Sales,Full-time,Medium,Keyboard,1311647,30,1
+341,45,Female,Hyderabad,Diploma,HR,Part-time,Very High,Mouse,1252808,0,1
+342,30,Male,Delhi,High School,Operations,Part-time,Medium,Printer,1769190,13,1
+343,44,Male,Bengaluru,Master,Sales,Part-time,Medium,Camera,820427,8,1
+344,40,Female,Hyderabad,Bachelor,Marketing,Full-time,Medium,Keyboard,868107,11,0
+345,56,Female,Hyderabad,Master,HR,Intern,Medium,Printer,1090441,22,1
+346,29,Male,Haveri,High School,Marketing,Full-time,Medium,Smartwatch,815372,18,1
+347,60,Female,Hyderabad,Master,Sales,Part-time,Medium,Printer,1451470,17,1
+348,58,Male,Mumbai,Master,Operations,Part-time,High,Camera,873544,15,1
+349,25,Female,Bengaluru,High School,Finance,Full-time,Medium,Tablet,1449469,23,1
+350,25,Other,Haveri,High School,Marketing,Full-time,High,Camera,869381,24,1
+351,40,Female,Mumbai,High School,Finance,Full-time,Medium,Printer,544659,1,0
+352,19,Female,Kolkata,Master,IT,Full-time,High,Mouse,1784813,4,0
+353,30,Male,Bengaluru,Diploma,IT,Full-time,High,Camera,1032905,12,1
+354,36,Male,Pune,Bachelor,Operations,Full-time,Medium,Phone,1324981,15,1
+355,59,Female,Kolkata,Bachelor,Marketing,Full-time,Low,Mouse,1137848,35,1
+356,60,Female,Chennai,Master,Finance,Full-time,Very High,Camera,761879,32,1
+357,24,Male,Bengaluru,Bachelor,Marketing,Contract,High,Tablet,1754867,23,1
+358,56,Male,Kolkata,Bachelor,IT,Full-time,High,Monitor,781834,1,1
+359,21,Female,Mumbai,PhD,IT,Part-time,Low,Smartwatch,1788811,3,0
+360,50,Male,Hyderabad,Diploma,Sales,Full-time,Medium,Smartwatch,877891,16,1
+361,54,Male,Kolkata,Master,Sales,Full-time,High,Keyboard,216691,21,1
+362,56,Male,Pune,,Operations,Full-time,Very High,Keyboard,239473,23,1
+363,27,Male,Bengaluru,Bachelor,Marketing,Part-time,Medium,Camera,1757326,5,1
+364,56,Male,Haveri,Master,HR,Full-time,High,Smartwatch,1035063,31,1
+365,22,Female,Mumbai,Bachelor,Marketing,Intern,High,Keyboard,807970,17,0
+366,40,Male,Pune,Bachelor,Finance,Full-time,Low,Phone,1494437,21,0
+367,38,Male,Hyderabad,Diploma,Marketing,Full-time,Medium,Monitor,1179782,1,1
+368,31,Male,Delhi,Bachelor,HR,Full-time,Medium,Camera,1250120,29,1
+369,18,Female,Chennai,Bachelor,IT,Part-time,Medium,Keyboard,1290428,19,1
+370,51,Female,Bengaluru,Bachelor,IT,Full-time,High,Headphones,501441,8,1
+371,32,Male,Kolkata,Bachelor,Operations,Full-time,Medium,Keyboard,322995,11,0
+372,46,Female,Mumbai,Bachelor,IT,Full-time,Medium,Laptop,1359416,12,1
+373,35,Other,Delhi,Bachelor,Operations,Full-time,High,Monitor,215330,0,1
+374,34,Female,Hyderabad,Diploma,Marketing,Full-time,High,Laptop,1345523,33,1
+375,56,Male,Pune,Bachelor,IT,Intern,High,Printer,390493,28,1
+376,22,Male,Hyderabad,Diploma,Operations,Full-time,High,Phone,605313,31,0
+377,49,Female,Hyderabad,Master,IT,Full-time,Medium,Mouse,1326569,12,0
+378,50,Female,Hyderabad,Bachelor,IT,Intern,High,Monitor,1189057,20,1
+379,34,Male,Haveri,Diploma,Sales,Full-time,Medium,Phone,1446090,16,1
+380,29,Male,Chennai,Master,HR,Full-time,Medium,Keyboard,1169738,17,1
+381,18,Female,Haveri,Master,HR,Part-time,Medium,Tablet,257515,21,0
+382,58,Male,Haveri,Diploma,HR,Contract,High,Camera,1540456,16,1
+383,58,Male,Kolkata,Diploma,Sales,Part-time,High,Laptop,529506,27,1
+384,28,Female,Kolkata,High School,IT,Full-time,Medium,Phone,400437,2,0
+385,19,Female,Haveri,High School,HR,Intern,Very High,Tablet,1603234,6,1
+386,23,Female,Mumbai,Master,Sales,Full-time,Very High,Camera,495638,32,1
+387,20,Female,Haveri,PhD,Finance,Intern,Low,Camera,1048437,31,0
+388,53,Female,Pune,High School,Marketing,Contract,High,Keyboard,967271,29,1
+389,56,Female,Delhi,Master,HR,Intern,Medium,Phone,1426606,13,0
+390,24,Male,Pune,High School,Sales,Full-time,Very High,Monitor,251515,16,0
+391,50,Female,Delhi,Bachelor,Marketing,Full-time,Medium,Laptop,352840,0,0
+392,25,Male,Hyderabad,Master,Finance,Part-time,Medium,Tablet,853263,10,0
+393,33,Female,Haveri,Bachelor,HR,Full-time,Medium,Phone,946685,26,1
+394,43,Female,Mumbai,High School,Sales,Full-time,Medium,Phone,1456915,12,1
+395,48,Male,Delhi,Bachelor,Sales,Intern,High,Camera,1161286,17,1
+396,55,Male,Haveri,PhD,IT,Part-time,High,Mouse,420917,4,1
+397,19,Female,Chennai,Diploma,Sales,Full-time,Medium,Printer,1765788,17,0
+398,26,Female,Kolkata,Diploma,IT,Full-time,High,Keyboard,925117,25,1
+399,30,Female,Bengaluru,Diploma,Sales,Full-time,Very High,Camera,1742638,20,1
+400,31,Male,,Bachelor,Operations,Full-time,High,Laptop,1783427,20,1
+401,60,Female,Haveri,Bachelor,Sales,Full-time,High,Smartwatch,263711,32,1
+402,51,Female,Kolkata,Master,Marketing,Contract,Medium,Keyboard,999590,8,1
+403,31,Female,Mumbai,Master,HR,Part-time,Medium,Laptop,863696,10,1
+404,59,Male,Kolkata,Master,Operations,Full-time,Very High,Laptop,987285,22,1
+405,39,Male,Chennai,Master,Marketing,Full-time,High,Keyboard,682103,17,1
+406,39,Male,Delhi,Diploma,Operations,Part-time,High,Laptop,1085246,35,1
+407,36,Male,Delhi,Bachelor,Marketing,Contract,Very High,Mouse,977358,2,1
+408,24,Female,Pune,Bachelor,Sales,Contract,Medium,Monitor,481327,4,0
+409,58,Female,Pune,Bachelor,Sales,Full-time,High,Printer,647388,12,1
+410,18,Female,Chennai,Master,Operations,Contract,Medium,Camera,418405,16,0
+411,25,Male,Bengaluru,Bachelor,Operations,Full-time,Medium,Laptop,1546633,32,1
+412,27,Male,Kolkata,PhD,Finance,Full-time,High,Headphones,1277315,17,1
+413,30,Male,Mumbai,Bachelor,IT,Contract,Medium,Keyboard,807802,15,0
+414,23,Other,Bengaluru,Bachelor,,Full-time,Very High,Mouse,821142,6,1
+415,18,Other,Hyderabad,Bachelor,HR,Full-time,Medium,Headphones,308140,15,0
+416,47,Male,Chennai,High School,IT,Full-time,High,Keyboard,649649,19,1
+417,59,Female,Hyderabad,Diploma,HR,Full-time,High,Monitor,1677565,21,1
+418,23,Female,Kolkata,Bachelor,IT,Full-time,High,Laptop,230854,21,0
+419,30,Female,Bengaluru,High School,Operations,Part-time,Very High,Printer,416719,15,1
+420,39,Male,Delhi,Master,IT,Full-time,Medium,Printer,1550602,5,0
+421,57,Female,Hyderabad,Diploma,Sales,Full-time,Medium,Camera,1022931,5,0
+422,47,Male,Haveri,Diploma,Finance,Contract,Medium,Monitor,232372,5,0
+423,50,Male,Hyderabad,Master,HR,Full-time,Medium,Keyboard,973422,22,1
+424,42,Male,Chennai,High School,Marketing,Intern,Very High,Camera,1394973,30,1
+425,35,Female,Hyderabad,Master,Operations,Full-time,High,Smartwatch,739017,31,1
+426,26,Female,Kolkata,Master,Marketing,Full-time,Medium,Mouse,798821,11,1
+427,55,Female,Chennai,High School,Operations,Full-time,Medium,Mouse,1202735,2,1
+428,52,Male,Kolkata,Master,Sales,Contract,High,Printer,1149874,22,1
+429,19,Male,Haveri,Bachelor,Marketing,Full-time,High,Printer,1642719,1,1
+430,48,Male,Delhi,Master,IT,Contract,Medium,Phone,581238,22,1
+431,21,Female,Mumbai,Master,Operations,Full-time,High,Headphones,627233,13,0
+432,49,Female,Haveri,Master,Marketing,Full-time,High,Phone,431747,30,1
+433,53,Female,Mumbai,Bachelor,HR,Full-time,High,Camera,1257171,22,1
+434,23,Male,Delhi,Bachelor,Finance,Full-time,Medium,Keyboard,1044089,26,0
+435,36,Male,Mumbai,Master,Sales,Full-time,High,Tablet,742061,14,1
+436,23,Female,Hyderabad,PhD,IT,Full-time,Medium,Mouse,1306901,30,0
+437,42,Male,Delhi,Bachelor,Marketing,Full-time,Medium,Phone,790233,18,0
+438,57,Female,Pune,Bachelor,HR,Part-time,High,Laptop,496699,22,1
+439,21,Male,Kolkata,Bachelor,IT,Full-time,High,Mouse,1054552,12,0
+440,35,Female,Haveri,Master,HR,Full-time,Medium,Phone,886901,16,1
+441,59,Female,Kolkata,PhD,Operations,Full-time,Very High,Monitor,836742,30,1
+442,30,Male,Bengaluru,Diploma,HR,Full-time,Low,Monitor,900341,14,1
+443,23,Female,Chennai,Diploma,Sales,Full-time,High,Smartwatch,1661007,0,1
+444,39,Female,Mumbai,Bachelor,Marketing,Full-time,Very High,Laptop,529886,13,1
+445,39,Female,Kolkata,Bachelor,IT,Full-time,High,Smartwatch,626816,14,0
+446,46,Female,Pune,Bachelor,Marketing,Contract,High,Laptop,1095380,15,1
+447,31,Male,Delhi,High School,HR,Full-time,High,Printer,255660,2,1
+448,59,Male,Hyderabad,Bachelor,Marketing,Full-time,High,Keyboard,416415,4,1
+449,40,Male,Hyderabad,Bachelor,HR,Contract,High,Mouse,1097466,11,1
+450,30,Female,Chennai,Bachelor,IT,Full-time,High,Keyboard,1005794,15,1
+451,59,Male,Chennai,Bachelor,Marketing,Full-time,Medium,Monitor,1237569,1,1
+452,57,Female,Bengaluru,Master,Marketing,Intern,High,Keyboard,363759,14,1
+453,39,Female,Chennai,Bachelor,Operations,Intern,Medium,Monitor,1563280,11,1
+454,19,Female,Delhi,Master,Marketing,Part-time,Very High,Printer,966579,1,1
+455,43,Male,Haveri,Bachelor,Finance,Full-time,Medium,Mouse,431142,9,1
+456,41,Male,Haveri,Bachelor,HR,Full-time,Medium,Smartwatch,684790,9,0
+457,24,Male,Haveri,Bachelor,HR,Intern,Very High,Headphones,548480,5,1
+458,45,Male,Bengaluru,High School,Sales,Intern,Medium,Mouse,912639,27,1
+459,54,Male,Haveri,Bachelor,Finance,Full-time,Medium,Smartwatch,940399,2,0
+460,22,Male,Chennai,Bachelor,Finance,Full-time,High,Tablet,882674,20,1
+461,49,Male,Chennai,Master,HR,Full-time,Medium,Phone,926832,23,1
+462,24,Female,Kolkata,Bachelor,Finance,Full-time,Medium,Tablet,1650852,29,0
+463,50,Female,Haveri,High School,HR,Part-time,High,Camera,1733818,19,1
+464,36,Female,Bengaluru,Bachelor,IT,Full-time,Medium,Keyboard,973696,19,1
+465,18,Male,Delhi,Diploma,IT,Full-time,Medium,Phone,1740098,27,1
+466,59,Male,Pune,Master,Sales,Full-time,Low,Printer,1505969,30,0
+467,25,Male,Hyderabad,Master,Finance,Full-time,Medium,Monitor,1508335,7,1
+468,43,Female,Delhi,Bachelor,IT,Full-time,Medium,Keyboard,545557,28,0
+469,25,Male,Hyderabad,Bachelor,Sales,Full-time,Low,Monitor,890250,16,1
+470,58,Female,Haveri,Bachelor,IT,Full-time,High,Phone,750374,3,1
+471,49,Female,Mumbai,Bachelor,IT,Intern,High,Headphones,336250,22,0
+472,52,Female,Pune,Master,IT,Full-time,Low,Mouse,301644,35,0
+473,36,Female,Pune,Master,Finance,Full-time,Medium,Mouse,1188342,5,1
+474,38,Male,Kolkata,Bachelor,Operations,Full-time,Very High,Printer,861611,0,1
+475,45,Female,Delhi,Bachelor,HR,Full-time,High,Mouse,1517670,32,1
+476,51,Male,Mumbai,High School,HR,Full-time,Medium,Printer,1263294,21,1
+477,54,Female,Hyderabad,Diploma,HR,Full-time,High,Laptop,317980,7,1
+478,18,Female,Hyderabad,Diploma,Finance,Full-time,Medium,Mouse,1537831,28,0
+479,46,Male,Chennai,Bachelor,Marketing,Full-time,High,Phone,983676,14,1
+480,22,Female,Haveri,PhD,HR,Part-time,Very High,Smartwatch,1096782,11,1
+481,30,Other,Haveri,Bachelor,Sales,Full-time,Very High,Tablet,1744412,10,1
+482,53,Male,Mumbai,Diploma,Operations,Full-time,Medium,Monitor,1216918,21,1
+483,28,Male,Haveri,High School,Operations,Full-time,Medium,Laptop,216103,4,0
+484,52,Female,Mumbai,Bachelor,Sales,Full-time,Medium,Printer,467172,13,1
+485,37,Female,Chennai,Master,Marketing,Full-time,Medium,Keyboard,870684,10,1
+486,28,Male,Bengaluru,Bachelor,Operations,Full-time,Medium,Monitor,240273,2,1
+487,32,Female,Delhi,Master,Marketing,Full-time,High,Smartwatch,451305,27,0
+488,40,Female,Kolkata,Master,HR,Full-time,Medium,Keyboard,1462535,0,0
+489,50,Female,Chennai,High School,IT,Intern,Very High,Smartwatch,411318,34,1
+490,44,Male,Pune,Bachelor,IT,Intern,Low,Printer,450602,3,0
+491,58,Male,Bengaluru,PhD,Operations,Intern,Low,Camera,997585,12,1
+492,55,Male,Pune,Bachelor,Sales,Full-time,Very High,Laptop,327694,3,1
+493,50,Male,Delhi,High School,HR,Full-time,High,Laptop,594208,13,1
+494,43,Female,Pune,Master,Finance,Full-time,Medium,Phone,1698851,21,0
+495,30,Male,Kolkata,Master,HR,Full-time,High,Mouse,1202987,3,1
+496,35,Female,Hyderabad,Bachelor,Marketing,Full-time,Medium,Mouse,1740905,18,1
+497,23,Male,Bengaluru,Bachelor,Sales,Full-time,Medium,Headphones,753885,27,0
+498,34,Female,Chennai,Diploma,Operations,Full-time,High,Mouse,1178337,16,1
+499,57,Other,Bengaluru,Master,HR,Full-time,Medium,Laptop,566466,4,0
+500,36,Female,Chennai,Bachelor,Finance,Full-time,High,Mouse,793392,24,1
+501,22,Female,Bengaluru,High School,IT,Part-time,Medium,Tablet,462942,6,0
+502,46,Female,Pune,Bachelor,Operations,Full-time,High,Laptop,1529848,0,1
+503,59,Female,Delhi,PhD,Sales,Contract,High,Monitor,478155,15,0
+504,55,Female,Mumbai,Master,Sales,Full-time,Medium,Smartwatch,511646,9,0
+505,29,Male,Bengaluru,Bachelor,Finance,Full-time,Low,Tablet,931369,1,1
+506,37,Female,Kolkata,High School,HR,Full-time,Medium,Monitor,875615,27,1
+507,40,Male,Haveri,PhD,Operations,Full-time,High,Smartwatch,688418,21,1
+508,28,Female,Haveri,Master,Finance,Full-time,High,Monitor,758368,32,1
+509,29,Male,Bengaluru,Bachelor,Marketing,Full-time,High,Phone,657941,17,1
+510,28,Female,Delhi,Bachelor,IT,Full-time,Medium,Laptop,1658574,15,1
+511,60,Male,Kolkata,Bachelor,HR,Full-time,Medium,Smartwatch,1120205,30,1
+512,50,Male,Hyderabad,Bachelor,Marketing,Full-time,High,Printer,1670040,2,1
+513,54,Female,Mumbai,High School,IT,Intern,Medium,Tablet,1778638,13,0
+514,53,Male,Mumbai,High School,IT,Full-time,High,Phone,1234435,28,1
+515,59,Female,Delhi,Diploma,Marketing,Full-time,Medium,Monitor,1517577,10,1
+516,22,Female,Kolkata,Master,HR,Full-time,Medium,Headphones,359399,31,0
+517,55,Male,Mumbai,Diploma,HR,Full-time,High,Headphones,1718055,10,1
+518,20,Male,Kolkata,Diploma,Sales,Full-time,High,Tablet,961152,14,1
+519,38,Female,Pune,Bachelor,HR,Full-time,High,Laptop,1335765,32,1
+520,43,Female,Kolkata,Diploma,IT,Part-time,Medium,Laptop,577432,8,0
+521,33,Male,Haveri,Diploma,IT,Full-time,Very High,Printer,334712,34,1
+522,24,Male,Delhi,Bachelor,IT,Full-time,High,Laptop,1613564,1,0
+523,26,Other,Haveri,Bachelor,IT,Full-time,Very High,Tablet,908106,9,1
+524,53,Male,Mumbai,Bachelor,Marketing,Contract,High,Mouse,404212,21,0
+525,31,Male,Delhi,Master,HR,Contract,High,Smartwatch,1246732,21,1
+526,31,Female,Mumbai,Diploma,IT,Intern,High,Monitor,267982,32,0
+527,57,Male,Mumbai,Master,IT,Part-time,Medium,Smartwatch,909766,34,1
+528,24,Female,Bengaluru,Master,Finance,Part-time,Medium,Mouse,1321175,24,0
+529,57,Male,Mumbai,Master,Operations,Full-time,High,Keyboard,1347082,23,1
+530,57,Female,Bengaluru,Bachelor,Finance,Contract,Low,Headphones,914323,11,0
+531,43,Male,Chennai,Bachelor,IT,Full-time,Low,Printer,779341,29,0
+532,25,Male,Bengaluru,Bachelor,HR,Full-time,Very High,Headphones,1538151,23,1
+533,24,Male,Bengaluru,Master,Finance,Part-time,Low,Mouse,479273,0,0
+534,30,Male,Kolkata,High School,HR,Full-time,High,Smartwatch,300900,29,0
+535,42,Female,Bengaluru,PhD,Operations,Full-time,High,Keyboard,434085,12,1
+536,24,Male,Bengaluru,Bachelor,Marketing,Full-time,Medium,Printer,1477744,17,1
+537,37,Female,Bengaluru,Master,Finance,Full-time,Very High,Printer,941243,17,1
+538,22,Female,Mumbai,Bachelor,Operations,Contract,Medium,Smartwatch,240482,29,0
+539,41,Female,Hyderabad,High School,HR,Full-time,Very High,Keyboard,453417,9,1
+540,18,Female,Haveri,Bachelor,IT,Contract,High,Monitor,225473,14,0
+541,48,Female,Pune,Bachelor,Operations,Full-time,Medium,Keyboard,1499374,1,1
+542,20,Male,Hyderabad,Bachelor,Operations,Contract,Medium,Keyboard,927331,12,0
+543,26,Male,Bengaluru,Bachelor,HR,Full-time,Medium,Phone,290260,3,0
+544,25,Male,Haveri,Diploma,Sales,Intern,Medium,Keyboard,538492,20,1
+545,53,Female,Bengaluru,Bachelor,HR,Full-time,Medium,Keyboard,1178657,32,1
+546,20,Female,Pune,Bachelor,Sales,Full-time,Very High,Tablet,1141824,16,1
+547,36,Female,Chennai,PhD,Marketing,Full-time,Medium,Mouse,1507246,32,1
+548,43,Male,Kolkata,Diploma,Marketing,Full-time,High,Camera,221823,35,0
+549,40,Male,Delhi,Bachelor,Sales,Full-time,Medium,Smartwatch,292427,1,0
+550,47,Female,Pune,Bachelor,Marketing,Part-time,Very High,Tablet,237331,18,1
+551,52,Male,Chennai,Bachelor,Sales,Intern,Medium,Smartwatch,818386,19,1
+552,34,Female,Hyderabad,Bachelor,Marketing,Part-time,Medium,Laptop,1357981,13,1
+553,53,Female,Kolkata,Bachelor,HR,Full-time,High,Printer,1254067,29,1
+554,31,Female,Pune,,Finance,Full-time,Medium,Monitor,520467,14,0
+555,60,Female,,Bachelor,Finance,Contract,High,Printer,1244727,1,1
+556,39,Male,Chennai,Master,Sales,Contract,Medium,Camera,1243396,19,1
+557,49,Male,Pune,High School,IT,Full-time,High,Smartwatch,490049,7,1
+558,55,Female,Delhi,Diploma,HR,Intern,High,Monitor,1394874,12,1
+559,52,Male,Mumbai,Bachelor,Operations,Full-time,High,Keyboard,864112,18,1
+560,54,Male,Chennai,High School,IT,Contract,Low,Laptop,276116,26,0
+561,41,Male,Bengaluru,Bachelor,Sales,Intern,Medium,Smartwatch,812741,10,1
+562,19,Male,Mumbai,Bachelor,Sales,Part-time,Medium,Mouse,1427002,13,0
+563,39,Female,Chennai,Master,Finance,Full-time,Medium,Keyboard,1307863,2,0
+564,25,Male,Haveri,Bachelor,IT,Full-time,Medium,Mouse,614842,13,0
+565,56,Female,Haveri,Bachelor,IT,Full-time,Very High,Phone,1406182,20,1
+566,28,Other,Delhi,Bachelor,HR,Contract,High,Headphones,811064,22,1
+567,27,Female,Chennai,High School,IT,Full-time,High,Phone,925590,10,1
+568,28,Male,Mumbai,High School,IT,Part-time,Medium,Keyboard,320355,2,0
+569,45,Female,Haveri,Bachelor,IT,Contract,Medium,Camera,1795248,20,1
+570,42,Female,Mumbai,PhD,HR,Full-time,High,Tablet,1538581,23,1
+571,58,Male,Haveri,High School,Operations,Full-time,Medium,Laptop,495784,3,0
+572,35,Male,Haveri,Bachelor,,Part-time,Medium,Monitor,1088381,18,1
+573,30,Female,Pune,Master,IT,Full-time,Medium,Keyboard,1444180,3,0
+574,20,Male,Delhi,Master,Sales,Full-time,High,Keyboard,997558,16,0
+575,18,Male,Kolkata,Bachelor,IT,Full-time,Very High,Mouse,521496,23,0
+576,34,Female,Pune,Bachelor,Finance,Full-time,Medium,Keyboard,1749059,25,1
+577,57,Male,Pune,Master,,Part-time,High,Monitor,615469,25,1
+578,40,Male,Haveri,Master,IT,Full-time,Medium,Keyboard,721899,27,0
+579,56,Male,Kolkata,Diploma,IT,Full-time,Medium,Mouse,782032,8,0
+580,22,Female,Bengaluru,Master,Finance,Full-time,High,Headphones,1623063,30,0
+581,22,Female,Kolkata,High School,Finance,Full-time,Medium,Monitor,990021,12,0
+582,53,Male,Haveri,Master,Finance,Full-time,High,Keyboard,1345895,13,1
+583,22,Male,Mumbai,,Sales,Part-time,Medium,Phone,1639963,28,0
+584,20,Male,Delhi,Diploma,Marketing,Full-time,Low,Printer,1684216,11,0
+585,35,Other,Haveri,High School,Marketing,Full-time,Very High,Smartwatch,1567419,2,1
+586,57,Male,Mumbai,Bachelor,Sales,Intern,Medium,Phone,1650640,25,1
+587,47,Male,Chennai,Bachelor,Sales,Full-time,High,Phone,1716126,23,1
+588,22,Male,Pune,Diploma,Finance,Full-time,Medium,Phone,1785469,20,1
+589,53,Male,Pune,Bachelor,HR,Full-time,Very High,Keyboard,1221811,5,1
+590,54,Female,Kolkata,Bachelor,Finance,Full-time,Medium,Monitor,393316,22,0
+591,52,Female,Bengaluru,Master,IT,Full-time,Medium,Phone,363568,7,0
+592,56,Male,Delhi,Master,Operations,Contract,High,Printer,1469547,19,1
+593,28,Female,Kolkata,Bachelor,Finance,Contract,Medium,Printer,692151,18,1
+594,60,Female,Hyderabad,Diploma,Marketing,Full-time,Medium,Camera,1483281,27,1
+595,31,Male,Mumbai,Bachelor,Operations,Full-time,Very High,Printer,1694272,35,1
+596,52,Female,Delhi,Master,Finance,Full-time,High,Mouse,1223885,6,1
+597,42,Female,Delhi,High School,Operations,Full-time,High,Camera,1418166,4,1
+598,51,Male,Hyderabad,Bachelor,Finance,Part-time,High,Printer,631755,20,1
+599,44,Male,Delhi,PhD,IT,Part-time,High,Camera,883952,34,1
+600,45,Female,Hyderabad,PhD,IT,Contract,Very High,Smartwatch,1743541,5,1
+601,44,Female,Chennai,Bachelor,IT,Full-time,High,Keyboard,1503302,17,1
+602,51,Female,Hyderabad,Bachelor,Operations,Part-time,Medium,Headphones,511164,14,1
+603,49,Male,Mumbai,Bachelor,Finance,Full-time,Low,Monitor,1696842,11,1
+604,23,Male,Hyderabad,Master,HR,Full-time,High,Printer,989312,23,1
+605,53,Female,Kolkata,High School,Finance,Contract,High,Printer,1547066,10,1
+606,41,Male,Mumbai,Diploma,HR,Full-time,Medium,Monitor,1024809,17,1
+607,31,Female,Delhi,Bachelor,Operations,Part-time,Medium,Monitor,1158308,30,1
+608,40,Female,Pune,Diploma,Operations,Part-time,Medium,Camera,442163,13,0
+609,59,Other,Hyderabad,Bachelor,IT,Contract,High,Printer,728636,0,1
+610,54,Female,Pune,Bachelor,Marketing,Full-time,High,Camera,1350497,31,1
+611,53,Female,Hyderabad,Master,Finance,Full-time,Medium,Smartwatch,1544677,9,1
+612,37,Female,Pune,Master,IT,Contract,High,Monitor,323964,27,1
+613,51,Male,Hyderabad,Bachelor,Operations,Contract,High,Keyboard,304520,27,1
+614,34,Male,Bengaluru,Master,IT,Full-time,Very High,Monitor,1302819,18,1
+615,47,Other,Haveri,Bachelor,HR,Contract,Low,Monitor,904294,3,0
+616,45,Female,Chennai,Bachelor,IT,Full-time,Very High,Keyboard,1554757,34,1
+617,28,Female,Bengaluru,Diploma,Finance,Full-time,High,Smartwatch,290516,24,1
+618,29,Male,Chennai,Master,Sales,Contract,High,Laptop,746022,15,1
+619,20,Female,Chennai,Master,HR,Full-time,Low,Smartwatch,237413,30,0
+620,24,Male,Bengaluru,Master,IT,Full-time,High,Monitor,1329262,28,1
+621,36,Male,Kolkata,Master,,Intern,High,Keyboard,1569722,27,1
+622,38,Female,Mumbai,PhD,Operations,Contract,Medium,Camera,433974,6,1
+623,25,Male,Delhi,Diploma,Marketing,Contract,Medium,Monitor,704832,22,0
+624,35,Female,Chennai,Master,Operations,Full-time,High,Laptop,1550438,10,1
+625,43,Female,Haveri,Bachelor,Sales,Intern,High,Printer,247117,2,1
+626,28,Male,Pune,Bachelor,Sales,Full-time,Low,Printer,1722292,12,0
+627,32,Male,Haveri,Bachelor,Marketing,Full-time,Medium,Camera,1616924,3,1
+628,33,Male,Mumbai,Bachelor,Sales,Full-time,Medium,Monitor,427363,3,1
+629,39,Male,Haveri,Bachelor,Finance,Contract,Very High,Headphones,405067,26,1
+630,33,Other,Haveri,Diploma,HR,Contract,Very High,Camera,1300813,18,1
+631,49,Other,Chennai,High School,Finance,Part-time,Medium,Printer,196356,14,0
+632,32,Male,Hyderabad,Bachelor,IT,Part-time,Medium,Monitor,999446,6,1
+633,36,Female,Bengaluru,Master,HR,Full-time,Medium,Tablet,286787,27,1
+634,34,Male,Haveri,Bachelor,Marketing,Full-time,High,Smartwatch,1041029,22,1
+635,25,Other,Kolkata,Bachelor,Operations,Full-time,Very High,Headphones,747322,21,1
+636,47,Female,Chennai,Bachelor,IT,Full-time,High,Tablet,1324514,6,1
+637,28,Female,Hyderabad,Bachelor,IT,Full-time,Low,Smartwatch,1606747,4,1
+638,30,Female,Chennai,Diploma,IT,Contract,Low,Smartwatch,971760,4,1
+639,52,Female,Bengaluru,Master,Marketing,Part-time,Medium,Smartwatch,1219666,0,1
+640,58,Male,Hyderabad,Diploma,HR,Contract,Very High,Headphones,1152529,34,1
+641,46,Female,Pune,Master,HR,Full-time,High,Camera,1775581,13,1
+642,57,Male,Kolkata,Master,IT,Full-time,High,Printer,554059,23,1
+643,54,Male,Kolkata,Bachelor,Operations,Full-time,Medium,Smartwatch,567075,35,0
+644,38,Male,Chennai,Master,Finance,Full-time,Very High,Keyboard,793181,33,1
+645,51,Female,Kolkata,Bachelor,Marketing,Full-time,Medium,Headphones,1373442,11,1
+646,32,Female,Hyderabad,Master,Marketing,Full-time,High,Monitor,1581690,17,1
+647,37,Male,Pune,Master,IT,Full-time,Very High,Phone,630482,16,1
+648,41,Male,Hyderabad,Master,Marketing,Part-time,High,Phone,358042,1,1
+649,59,Male,Kolkata,Bachelor,Sales,Full-time,Very High,Headphones,1166013,27,1
+650,54,Male,Pune,Master,Sales,Full-time,Medium,Smartwatch,1148072,20,1
+651,39,Female,Bengaluru,PhD,,Full-time,High,Headphones,787128,13,1
+652,46,Male,Bengaluru,Bachelor,Operations,Full-time,Low,Phone,478545,20,0
+653,26,Female,Chennai,Master,Operations,Full-time,High,Headphones,1556794,26,1
+654,52,Female,Hyderabad,Master,Finance,Full-time,Medium,Printer,1551394,0,0
+655,41,Male,Pune,Bachelor,IT,Full-time,Low,Monitor,1390999,23,0
+656,40,Female,Chennai,Master,Operations,Full-time,Low,Tablet,1118051,31,1
+657,50,Female,Hyderabad,Bachelor,Operations,Contract,Medium,Smartwatch,603510,26,1
+658,45,Female,Kolkata,Bachelor,Sales,Full-time,High,Camera,832939,22,1
+659,21,Female,Delhi,High School,Sales,Full-time,Medium,Camera,290858,3,0
+660,30,Male,Chennai,Diploma,HR,Full-time,Medium,Monitor,584716,26,0
+661,25,Female,Hyderabad,Master,IT,Full-time,Very High,Smartwatch,909709,27,1
+662,49,Male,Chennai,Bachelor,Operations,Full-time,Very High,Printer,887688,17,1
+663,19,Male,Kolkata,Bachelor,Finance,Contract,Medium,Keyboard,310209,20,0
+664,26,Female,Kolkata,Diploma,HR,Full-time,Medium,Tablet,1731332,22,1
+665,43,Female,Hyderabad,Bachelor,Marketing,Part-time,High,Keyboard,614547,4,0
+666,47,Male,Chennai,Master,IT,Full-time,High,Smartwatch,1004919,9,1
+667,39,Male,Hyderabad,Master,IT,Full-time,Medium,Smartwatch,933713,28,1
+668,55,Male,Mumbai,High School,HR,Full-time,High,Printer,940573,35,1
+669,57,Male,Chennai,Bachelor,Finance,Full-time,Medium,Printer,1548951,9,1
+670,23,Female,Mumbai,Bachelor,Finance,Full-time,Medium,Camera,1388964,14,0
+671,58,Female,Mumbai,Bachelor,HR,Intern,High,Tablet,1585569,32,1
+672,44,Male,Bengaluru,Bachelor,Finance,Part-time,High,Laptop,794056,5,1
+673,45,Female,Hyderabad,Bachelor,Finance,Intern,High,Mouse,609549,9,1
+674,22,Male,Bengaluru,Bachelor,Sales,Full-time,Low,Keyboard,872427,2,0
+675,44,Male,Pune,,Sales,Contract,Medium,Keyboard,1089615,8,1
+676,49,Male,Chennai,Bachelor,Operations,Full-time,Low,Camera,725855,22,1
+677,42,Female,Delhi,Bachelor,Marketing,Full-time,Medium,Keyboard,925294,12,1
+678,21,Female,Haveri,Master,HR,Intern,Low,Headphones,424490,35,0
+679,40,Female,Hyderabad,Master,Operations,Part-time,High,Laptop,1125827,32,1
+680,58,Female,Pune,Bachelor,Sales,Contract,High,Phone,1336371,32,1
+681,49,Male,Pune,Master,HR,Part-time,High,Tablet,1033994,26,1
+682,23,Female,Bengaluru,Master,Finance,Full-time,Medium,Smartwatch,1594310,25,0
+683,59,Female,Mumbai,Diploma,Marketing,Part-time,Low,Mouse,1792998,18,0
+684,59,Female,Hyderabad,Bachelor,Marketing,Full-time,High,Smartwatch,1647060,35,1
+685,25,Female,Kolkata,Bachelor,Finance,Contract,Low,Printer,330624,3,0
+686,52,Male,Mumbai,Master,IT,Contract,Very High,Tablet,1606901,26,1
+687,35,Female,Bengaluru,Diploma,HR,Full-time,Low,Printer,720602,5,1
+688,43,Other,Kolkata,Bachelor,IT,Full-time,High,Camera,911890,12,1
+689,37,Female,Kolkata,Diploma,Marketing,Full-time,Very High,Phone,847405,9,1
+690,51,Male,Mumbai,Bachelor,Sales,Full-time,High,Headphones,640187,21,1
+691,60,Female,Chennai,PhD,Finance,Full-time,High,Phone,1601113,28,1
+692,52,Female,Pune,Bachelor,Marketing,Part-time,High,Keyboard,1213437,2,1
+693,58,Male,Mumbai,Master,Marketing,Full-time,Medium,Monitor,1746487,21,1
+694,58,Other,Delhi,PhD,Marketing,Contract,High,Mouse,1726622,7,1
+695,21,Male,Chennai,Master,IT,Full-time,Very High,Keyboard,860013,2,1
+696,28,Female,Pune,Diploma,Sales,Full-time,Very High,Tablet,1357822,15,1
+697,49,Female,Delhi,Master,Operations,Full-time,Medium,Monitor,993830,20,1
+698,43,Male,Chennai,High School,Marketing,Contract,Medium,Phone,981655,7,1
+699,20,Female,Delhi,Bachelor,HR,Full-time,High,Mouse,1378216,14,0
+700,22,Male,Haveri,Master,Finance,Full-time,High,Monitor,1295870,34,1
+701,40,Male,Mumbai,Bachelor,Operations,Full-time,Medium,Printer,1657029,12,0
+702,44,Male,Mumbai,Bachelor,IT,Contract,Medium,Mouse,1431512,35,1
+703,25,Male,Mumbai,Bachelor,Sales,Full-time,Medium,Keyboard,1187869,30,1
+704,25,Male,Kolkata,Master,IT,Full-time,Medium,Keyboard,1669217,13,1
+705,23,Female,Kolkata,Master,Operations,Contract,Medium,Phone,345862,20,0
+706,42,Female,Hyderabad,Bachelor,IT,Contract,Low,Laptop,1416410,25,1
+707,18,Male,Mumbai,Master,IT,Full-time,Low,Mouse,815499,16,0
+708,42,Male,Haveri,Diploma,HR,Full-time,Very High,Tablet,881769,14,1
+709,38,Female,Chennai,Diploma,HR,Full-time,Low,Headphones,1446313,11,0
+710,38,Female,Haveri,Bachelor,Finance,Full-time,Low,Laptop,623242,5,0
+711,47,Male,Delhi,PhD,HR,Part-time,Medium,Printer,1611484,0,1
+712,40,Male,Kolkata,Diploma,Finance,Full-time,Medium,Keyboard,989808,12,1
+713,49,Male,Haveri,Diploma,Sales,Full-time,Very High,Keyboard,745382,28,1
+714,50,Female,Mumbai,Diploma,Sales,Full-time,Very High,Camera,711648,8,1
+715,57,Female,Pune,Master,Operations,Full-time,Medium,Printer,861893,6,1
+716,52,Male,Delhi,Diploma,Finance,Full-time,Medium,Camera,1707279,11,0
+717,40,Female,Delhi,,Sales,Part-time,Medium,Headphones,346282,21,0
+718,39,Male,Delhi,PhD,Marketing,Full-time,Low,Camera,1002905,7,1
+719,28,Male,Pune,High School,HR,Intern,Medium,Mouse,1532708,7,1
+720,43,Female,Delhi,Bachelor,Marketing,Part-time,Medium,Tablet,944731,4,1
+721,23,Female,Pune,Bachelor,Operations,Full-time,Low,Headphones,1096949,11,0
+722,58,Female,Hyderabad,Master,HR,Full-time,High,Printer,744078,7,1
+723,54,Male,Haveri,Bachelor,HR,Full-time,Low,Camera,400664,29,0
+724,23,Male,Kolkata,Bachelor,Finance,Full-time,Low,Laptop,1215839,32,0
+725,51,Female,Bengaluru,Diploma,HR,Full-time,High,Tablet,1670328,13,1
+726,23,Male,Kolkata,Master,Sales,Contract,Medium,Printer,1022483,3,0
+727,49,Female,Bengaluru,Master,Operations,Full-time,Medium,Printer,879901,3,0
+728,21,Female,Hyderabad,Diploma,Sales,Full-time,Low,Monitor,389059,11,0
+729,38,Male,Delhi,Bachelor,IT,Full-time,Medium,Mouse,1710462,16,1
+730,46,Female,Pune,Master,HR,Full-time,Medium,Printer,1588117,19,0
+731,49,Female,Pune,High School,Marketing,Intern,High,Camera,1641163,10,1
+732,36,Male,Haveri,Bachelor,HR,Full-time,Very High,Smartwatch,761601,12,1
+733,57,Female,Chennai,Bachelor,Sales,Part-time,Medium,Smartwatch,1192985,10,1
+734,51,Male,Kolkata,Bachelor,Marketing,Contract,Medium,Keyboard,880777,18,1
+735,26,Female,Delhi,Bachelor,HR,Full-time,High,Headphones,560135,25,1
+736,46,Female,Mumbai,Bachelor,Sales,Full-time,High,Monitor,513180,1,1
+737,49,Female,Chennai,Diploma,Finance,Full-time,Medium,Phone,801841,17,1
+738,32,Female,Hyderabad,Bachelor,IT,Contract,Low,Phone,1076505,23,0
+739,49,Female,Pune,Master,Finance,Full-time,Medium,Tablet,377643,24,0
+740,56,Female,Haveri,Bachelor,Finance,Part-time,High,Phone,1317329,20,1
+741,53,Male,Mumbai,High School,IT,Contract,Medium,Printer,921579,18,1
+742,50,Female,Delhi,Master,Operations,Contract,Medium,Printer,1607488,24,1
+743,45,Female,Kolkata,Diploma,Sales,Full-time,Medium,Camera,631645,13,1
+744,29,Female,Chennai,Master,IT,Full-time,Medium,Tablet,263604,20,1
+745,52,Female,Mumbai,Bachelor,Operations,Part-time,High,Camera,685530,11,1
+746,33,Female,Kolkata,Master,Operations,Full-time,High,Phone,1756798,15,1
+747,40,Male,Chennai,Diploma,IT,Contract,High,Headphones,701636,4,1
+748,31,Female,Kolkata,Diploma,IT,Full-time,Medium,Phone,1320185,12,1
+749,31,Male,Kolkata,Bachelor,Finance,Full-time,Low,Laptop,1546134,5,0
+750,24,Male,Kolkata,High School,Sales,Contract,High,Phone,640564,8,0
+751,59,Female,Hyderabad,Diploma,Marketing,Full-time,High,Phone,1221006,15,1
+752,24,Female,Haveri,Master,Finance,Full-time,Low,Headphones,511249,18,0
+753,21,Female,Kolkata,Master,Sales,Full-time,Medium,Camera,766774,33,1
+754,58,Male,Delhi,High School,IT,Full-time,High,Printer,659662,0,1
+755,41,Female,Bengaluru,Master,Sales,Contract,High,Headphones,1269269,32,1
+756,36,Male,Delhi,Master,Operations,Full-time,Very High,Phone,1598676,11,1
+757,49,Male,Pune,Master,Sales,Full-time,High,Laptop,588860,26,0
+758,34,Male,Hyderabad,Master,Finance,Full-time,Medium,Monitor,652052,24,0
+759,23,Male,Bengaluru,Bachelor,HR,Intern,Medium,Mouse,1509928,34,0
+760,49,Other,Hyderabad,Bachelor,Operations,Full-time,Medium,Tablet,929770,3,1
+761,25,Female,Mumbai,Bachelor,IT,Intern,High,Tablet,1011163,34,1
+762,41,Female,Hyderabad,Master,HR,Contract,High,Smartwatch,1323296,2,1
+763,58,Female,Hyderabad,High School,IT,Full-time,Medium,Tablet,402888,31,0
+764,58,Male,Pune,Bachelor,Operations,Contract,Very High,Tablet,1592624,23,1
+765,33,Male,Chennai,High School,Finance,Part-time,Medium,Headphones,771663,17,1
+766,51,Male,Chennai,PhD,Operations,Full-time,Low,Monitor,1246885,14,0
+767,44,Female,Pune,Bachelor,Sales,Full-time,Medium,Monitor,880135,3,1
+768,38,Other,Pune,Bachelor,Sales,Contract,Very High,Mouse,1400037,28,1
+769,24,Male,Haveri,Master,Sales,Contract,Very High,Smartwatch,1170765,26,1
+770,34,Male,Delhi,PhD,HR,Contract,High,Headphones,460789,33,1
+771,46,Other,Chennai,Diploma,Sales,Intern,Very High,Smartwatch,484308,26,1
+772,60,Female,Delhi,Master,Marketing,Full-time,Very High,Laptop,1601401,34,1
+773,18,Female,Hyderabad,Master,Operations,Contract,High,Smartwatch,1021760,31,0
+774,48,Male,Mumbai,High School,Sales,Contract,Very High,Tablet,626665,15,1
+775,54,Female,Chennai,Master,Operations,Full-time,Medium,Headphones,412078,25,0
+776,58,Female,,Bachelor,Operations,Full-time,High,Phone,387972,9,1
+777,36,Female,Hyderabad,Bachelor,Sales,Full-time,High,Monitor,1670244,28,1
+778,23,Female,Haveri,Bachelor,Finance,Contract,High,Keyboard,1761516,21,1
+779,29,Male,Kolkata,Diploma,IT,Full-time,Medium,Mouse,817470,15,1
+780,54,Male,Chennai,Diploma,HR,Part-time,High,Laptop,506656,22,1
+781,55,Female,Bengaluru,High School,Operations,Full-time,Very High,Phone,858585,9,1
+782,45,Female,Mumbai,High School,IT,Full-time,Medium,Mouse,401376,22,0
+783,23,Female,Bengaluru,Bachelor,Finance,Full-time,Very High,Keyboard,1070444,17,1
+784,23,Male,Haveri,Bachelor,Marketing,Full-time,Medium,Camera,1194154,11,0
+785,38,Male,Kolkata,Diploma,HR,Contract,Medium,Smartwatch,1776167,35,1
+786,43,Male,Hyderabad,Master,Operations,Full-time,Low,Camera,696558,2,0
+787,19,Female,Mumbai,Bachelor,Sales,Contract,High,Camera,500456,27,0
+788,47,Female,Bengaluru,Bachelor,IT,Full-time,High,Keyboard,396025,7,1
+789,41,Female,Kolkata,Master,HR,Intern,Medium,Camera,791016,8,1
+790,18,Male,Delhi,Bachelor,Marketing,Full-time,High,Laptop,1153816,5,0
+791,22,Female,Bengaluru,Master,Operations,Full-time,Medium,Printer,287942,3,0
+792,37,Male,Mumbai,High School,Operations,Full-time,Medium,Monitor,1409556,4,1
+793,49,Male,Delhi,Master,Operations,Full-time,Very High,Tablet,925374,29,1
+794,53,Female,Pune,PhD,IT,Full-time,High,Phone,1464982,33,1
+795,36,Female,Kolkata,Master,Marketing,Contract,High,Phone,931043,21,1
+796,30,Female,Delhi,Bachelor,IT,Full-time,High,Keyboard,431930,0,1
+797,59,Female,Pune,Bachelor,IT,Full-time,Very High,Headphones,214768,31,1
+798,37,Female,Bengaluru,Bachelor,Marketing,Full-time,Medium,Camera,1082125,21,1
+799,31,Male,Bengaluru,Bachelor,Finance,Full-time,Medium,Mouse,1053892,18,1
+800,37,Female,Bengaluru,Master,Sales,Part-time,Low,Laptop,1498159,34,0
+801,18,Female,,PhD,Operations,Full-time,High,Tablet,1601152,14,0
+802,30,Male,Hyderabad,Bachelor,IT,Part-time,High,Keyboard,440961,12,1
+803,40,Male,Haveri,High School,Sales,Intern,High,Camera,689793,28,1
+804,57,Female,Bengaluru,Bachelor,Operations,Full-time,Medium,Laptop,516445,18,0
+805,49,Male,Bengaluru,High School,Finance,Full-time,Low,Monitor,352876,25,0
+806,51,Male,Haveri,Diploma,Sales,Full-time,High,Phone,183906,25,1
+807,41,Male,Bengaluru,Bachelor,Finance,Full-time,Very High,Monitor,313345,30,1
+808,22,Male,Mumbai,Master,Operations,Full-time,Medium,Monitor,1029907,11,0
+809,34,Female,Hyderabad,Diploma,IT,Intern,Medium,Keyboard,426021,2,1
+810,60,Male,Hyderabad,Diploma,Operations,Part-time,Medium,Headphones,495384,17,0
+811,19,Female,Mumbai,High School,Marketing,Full-time,Medium,Tablet,370893,23,0
+812,55,Male,Chennai,Master,Marketing,Contract,Medium,Keyboard,1353273,29,1
+813,47,Male,Pune,Master,Finance,Full-time,Medium,Camera,1209807,9,1
+814,30,Female,Chennai,High School,Sales,Contract,High,Printer,1738787,26,1
+815,51,Female,Chennai,High School,Finance,Full-time,Medium,Phone,360621,29,0
+816,53,Male,Bengaluru,Bachelor,HR,Full-time,Medium,Printer,518184,29,0
+817,19,Male,Chennai,Bachelor,Operations,Intern,Low,Camera,918235,29,0
+818,22,Female,Haveri,Bachelor,Sales,Contract,Very High,Tablet,1231537,35,1
+819,46,Male,Pune,Bachelor,Marketing,Contract,Medium,Monitor,390728,23,1
+820,60,Male,Kolkata,Master,IT,Full-time,Medium,Phone,523172,13,0
+821,19,Male,Mumbai,Bachelor,Marketing,Contract,Low,Monitor,862851,15,0
+822,46,Female,Bengaluru,Bachelor,Sales,Full-time,High,Mouse,209171,26,1
+823,23,Female,Hyderabad,High School,Operations,Full-time,Very High,Camera,820345,8,1
+824,45,Male,Mumbai,PhD,IT,Full-time,Low,Phone,1408858,21,0
+825,44,Female,Hyderabad,PhD,Sales,Full-time,Medium,Camera,1033156,20,1
+826,21,Male,Kolkata,Master,Sales,Full-time,Medium,Camera,883088,23,0
+827,47,Female,Delhi,Bachelor,Sales,Full-time,High,Camera,970424,15,1
+828,56,Male,Hyderabad,Diploma,IT,Contract,Very High,Tablet,1713795,26,1
+829,55,Female,Pune,Master,Finance,Contract,Medium,Printer,1023109,2,1
+830,19,Female,Mumbai,Master,HR,Intern,Medium,Tablet,1045543,26,0
+831,28,Male,Kolkata,Diploma,Sales,Full-time,High,Camera,1687922,29,1
+832,28,Male,Mumbai,Bachelor,HR,Intern,High,Camera,435122,31,1
+833,37,Male,Haveri,Bachelor,Finance,Full-time,Medium,Printer,335462,33,0
+834,24,Other,Pune,Master,Sales,Full-time,Medium,Monitor,908635,12,0
+835,54,Other,Mumbai,Bachelor,IT,Contract,Medium,Keyboard,696105,1,0
+836,51,Male,Pune,Bachelor,Marketing,Full-time,High,Monitor,508684,23,1
+837,52,Female,Mumbai,Bachelor,Marketing,Full-time,High,Monitor,373596,3,0
+838,26,Male,Hyderabad,Bachelor,IT,Full-time,High,Keyboard,1602408,10,1
+839,18,Male,Kolkata,Bachelor,IT,Full-time,High,Tablet,1175152,25,1
+840,57,Female,Kolkata,High School,Operations,Contract,Medium,Tablet,1299263,21,1
+841,30,Female,Haveri,Master,HR,Full-time,Medium,Camera,371297,21,1
+842,46,Male,Chennai,Bachelor,Operations,Full-time,Low,Headphones,732807,27,0
+843,57,Male,Hyderabad,Bachelor,Finance,Full-time,Very High,Monitor,1185747,5,1
+844,19,Male,Delhi,Diploma,Finance,Full-time,High,Laptop,1035069,28,1
+845,18,Other,Kolkata,Diploma,HR,Part-time,Medium,Phone,1305709,21,0
+846,18,Male,Chennai,Bachelor,Sales,Intern,Low,Monitor,1264558,15,0
+847,24,Female,Haveri,Diploma,IT,Contract,High,Keyboard,849605,16,1
+848,20,Female,Delhi,High School,Finance,Contract,High,Smartwatch,1448230,18,0
+849,53,Female,Pune,Master,Finance,Full-time,High,Smartwatch,600593,19,0
+850,44,Female,Mumbai,Bachelor,IT,Contract,Medium,Camera,309838,12,0
+851,60,Male,Pune,Bachelor,Finance,Full-time,Very High,Headphones,1659670,8,1
+852,52,Male,Bengaluru,Bachelor,Sales,Full-time,High,Phone,216480,6,1
+853,59,Female,Bengaluru,Master,Marketing,Part-time,High,Camera,639543,12,1
+854,28,Female,Delhi,Bachelor,IT,Full-time,High,Keyboard,365413,9,1
+855,30,Male,Chennai,Master,Operations,Contract,Very High,Monitor,555565,18,1
+856,54,Female,Pune,Master,Operations,Part-time,Very High,Keyboard,819894,32,1
+857,28,Male,Delhi,Bachelor,Marketing,Intern,High,Printer,389967,3,0
+858,20,Female,Bengaluru,Bachelor,Operations,Full-time,Medium,Keyboard,936065,11,0
+859,46,Male,Delhi,Master,Finance,Full-time,Medium,Tablet,1682266,1,1
+860,52,Female,Chennai,Bachelor,Marketing,Contract,High,Laptop,401067,35,1
+861,59,Male,Hyderabad,Bachelor,Marketing,Full-time,High,Phone,1681065,25,1
+862,57,Female,Pune,Bachelor,Sales,Full-time,Low,Mouse,846068,8,0
+863,23,Male,Mumbai,Bachelor,HR,Part-time,Medium,Printer,1139781,14,0
+864,51,Female,Hyderabad,High School,Sales,Intern,Very High,Tablet,895429,26,1
+865,54,Female,Pune,Bachelor,Operations,Contract,Very High,Keyboard,692946,34,1
+866,48,Male,Haveri,Diploma,Operations,Full-time,Very High,Smartwatch,356725,20,1
+867,53,Female,Hyderabad,Bachelor,Finance,Full-time,Medium,Camera,1141211,9,0
+868,54,Female,Haveri,Bachelor,HR,Full-time,High,Tablet,1664990,25,1
+869,37,Female,Mumbai,Master,Marketing,Full-time,High,Laptop,1023677,24,1
+870,19,Female,Pune,High School,IT,Full-time,Medium,Tablet,1150617,23,0
+871,37,Female,Bengaluru,Bachelor,IT,Full-time,Medium,Tablet,1222865,1,0
+872,26,Male,Bengaluru,Bachelor,Sales,Full-time,Very High,Camera,809427,25,1
+873,22,Female,Haveri,High School,Operations,Full-time,Low,Laptop,375371,0,0
+874,23,Male,Chennai,Diploma,HR,Full-time,High,Tablet,1001190,32,0
+875,47,Other,Hyderabad,High School,Finance,Full-time,High,Camera,1587663,31,1
+876,39,Female,Hyderabad,Diploma,HR,Full-time,High,Smartwatch,689000,20,0
+877,41,Male,Pune,Bachelor,Finance,Part-time,Medium,Printer,1591779,23,1
+878,50,Male,Mumbai,Bachelor,IT,Full-time,High,Printer,1564017,2,1
+879,41,Male,Mumbai,Bachelor,Sales,Contract,Medium,Mouse,576583,31,1
+880,45,Female,Bengaluru,High School,Sales,Full-time,High,Keyboard,1111524,9,1
+881,21,Female,Haveri,Diploma,HR,Full-time,Medium,Tablet,1391040,9,0
+882,54,Female,Mumbai,High School,HR,Full-time,High,Printer,981731,25,1
+883,37,Male,Hyderabad,Bachelor,Marketing,Full-time,High,Printer,1312978,33,1
+884,24,Other,Chennai,Bachelor,HR,Full-time,Medium,Camera,1655635,17,0
+885,52,Male,Mumbai,Bachelor,IT,Contract,Medium,Monitor,1196177,18,0
+886,49,Female,Chennai,Diploma,IT,Contract,High,Phone,1537527,19,1
+887,20,Male,Bengaluru,High School,Operations,Full-time,Low,Smartwatch,1477565,10,0
+888,26,Female,Mumbai,PhD,Finance,Full-time,Medium,Keyboard,1496739,21,1
+889,18,Male,Mumbai,High School,IT,Part-time,Medium,Keyboard,1560817,34,0
+890,29,Female,Haveri,Diploma,Operations,Full-time,Very High,Laptop,545487,13,1
+891,22,Male,Hyderabad,Diploma,IT,Full-time,High,Headphones,209735,27,0
+892,48,Male,Kolkata,PhD,Finance,Contract,Medium,Tablet,428059,27,1
+893,40,Female,,Bachelor,IT,Full-time,Very High,Phone,584467,30,1
+894,60,Female,Mumbai,Bachelor,Marketing,Part-time,High,Laptop,1297957,26,1
+895,50,Male,Hyderabad,PhD,Marketing,Full-time,Medium,Camera,1006110,33,1
+896,44,Female,Kolkata,High School,Marketing,Full-time,Medium,Printer,939200,25,1
+897,39,Male,Hyderabad,PhD,HR,Full-time,Medium,Camera,194707,35,0
+898,20,Male,Bengaluru,Diploma,HR,Contract,Medium,Smartwatch,1287615,25,0
+899,21,Male,Delhi,Bachelor,Operations,Full-time,High,Monitor,770079,30,1
+900,44,Female,Kolkata,Bachelor,Marketing,Contract,Low,Printer,1412216,32,0
+901,18,Female,Hyderabad,Bachelor,IT,Contract,High,Mouse,362673,35,0
+902,19,Female,Kolkata,Master,Marketing,Contract,Medium,Smartwatch,658408,21,0
+903,27,Other,Hyderabad,Diploma,Marketing,Full-time,Medium,Tablet,268611,25,1
+904,56,Female,Bengaluru,PhD,Sales,Full-time,Medium,Headphones,641133,34,0
+905,37,Female,Haveri,Bachelor,Sales,Full-time,High,Camera,1675838,13,1
+906,48,Female,Haveri,Bachelor,IT,Full-time,High,Headphones,975147,4,1
+907,35,Other,Pune,PhD,IT,Contract,Medium,Keyboard,892082,31,1
+908,25,Female,Kolkata,High School,IT,Full-time,Medium,Laptop,623150,22,1
+909,33,Male,Mumbai,Master,IT,Contract,Medium,Camera,609090,15,0
+910,21,Male,Kolkata,Bachelor,Operations,Full-time,High,Headphones,1261019,25,0
+911,51,Male,Mumbai,Master,Sales,Full-time,Medium,Tablet,1775987,1,1
+912,25,Other,Kolkata,Diploma,Marketing,Full-time,High,Printer,1389704,17,1
+913,34,Male,Mumbai,Bachelor,HR,Contract,Medium,Keyboard,1373929,9,1
+914,60,Male,Hyderabad,Bachelor,Operations,Full-time,Medium,Camera,944703,10,1
+915,43,Female,Haveri,Bachelor,HR,Full-time,High,Laptop,339794,34,1
+916,37,Male,Bengaluru,Diploma,Operations,Contract,High,Laptop,1352556,19,1
+917,41,Male,Bengaluru,Diploma,IT,Full-time,Low,Headphones,1490135,5,1
+918,51,Male,Haveri,Master,IT,Full-time,Very High,Printer,1006909,13,1
+919,28,Male,Bengaluru,High School,IT,Full-time,Medium,Smartwatch,328245,8,1
+920,45,Other,Hyderabad,Master,Marketing,Full-time,Medium,Smartwatch,1334852,32,1
+921,55,Male,Kolkata,PhD,HR,Full-time,Medium,Keyboard,1672125,10,1
+922,42,Male,Hyderabad,High School,Finance,Full-time,High,Laptop,544448,12,1
+923,37,Female,Chennai,Diploma,Finance,Full-time,High,Laptop,438294,12,1
+924,24,Female,Chennai,Bachelor,Marketing,Full-time,Low,Phone,1376926,6,0
+925,28,Female,Pune,High School,Finance,Full-time,Very High,Mouse,717562,28,1
+926,58,Female,Hyderabad,Bachelor,IT,Full-time,High,Headphones,1338501,20,1
+927,41,Female,Hyderabad,Bachelor,Finance,Full-time,Very High,Phone,1319144,15,1
+928,30,Female,Mumbai,Bachelor,HR,Full-time,High,Smartwatch,611901,14,1
+929,35,Male,Pune,Bachelor,Marketing,Full-time,Very High,Mouse,248462,24,1
+930,42,Female,Pune,Master,Marketing,Full-time,High,Printer,1080673,3,1
+931,41,Male,Pune,Bachelor,IT,Full-time,Medium,Tablet,840586,33,1
+932,48,Male,Bengaluru,Diploma,Marketing,Contract,Medium,Tablet,1565605,20,1
+933,29,Female,Pune,Bachelor,IT,Contract,High,Laptop,759926,8,1
+934,45,Female,Pune,Master,Sales,Full-time,Medium,Monitor,584226,19,0
+935,37,Female,Mumbai,Bachelor,Finance,Full-time,High,Phone,1573490,30,1
+936,58,Other,Haveri,Bachelor,HR,Full-time,Low,Tablet,1372287,6,0
+937,24,Female,Hyderabad,Bachelor,Finance,Contract,High,Smartwatch,1181748,18,0
+938,24,Male,Chennai,High School,HR,Full-time,Medium,Printer,1725427,21,0
+939,37,Male,Pune,Diploma,Marketing,Full-time,Very High,Printer,1448457,29,1
+940,39,Other,Hyderabad,High School,Operations,Full-time,Medium,Monitor,1583312,20,1
+941,47,Female,Hyderabad,PhD,Marketing,Full-time,Medium,Tablet,1474384,26,1
+942,35,Female,Delhi,Diploma,Finance,Full-time,High,Smartwatch,830462,27,1
+943,57,Female,Kolkata,Master,Sales,Contract,High,Smartwatch,281015,32,1
+944,38,Female,Kolkata,Diploma,Finance,Contract,High,Laptop,1163677,13,1
+945,23,Female,Mumbai,Bachelor,Marketing,Full-time,Very High,Monitor,1419127,25,1
+946,23,Male,,Bachelor,,Full-time,Medium,Camera,1786668,8,0
+947,59,Male,Bengaluru,Bachelor,Finance,Full-time,High,Headphones,1284208,30,1
+948,23,Male,Delhi,Master,Finance,Full-time,Medium,Mouse,1100869,34,0
+949,58,Male,Kolkata,PhD,Finance,Full-time,High,Phone,1112658,10,1
+950,29,Female,Mumbai,Master,Sales,Full-time,Medium,Mouse,366344,20,1
+951,22,Male,Chennai,Diploma,Marketing,Contract,Low,Printer,191945,29,0
+952,31,Male,Mumbai,Master,Finance,Intern,High,Tablet,253597,0,1
+953,44,Male,Pune,Diploma,Marketing,Part-time,High,Printer,1645899,25,1
+954,36,Male,Chennai,Master,Marketing,Part-time,Medium,Monitor,1460310,29,0
+955,51,Female,Hyderabad,Bachelor,Finance,Full-time,Very High,Smartwatch,601484,31,1
+956,44,Female,Kolkata,Bachelor,Operations,Full-time,High,Smartwatch,866278,7,1
+957,35,Female,Hyderabad,Diploma,HR,Full-time,Medium,Keyboard,963457,27,1
+958,45,Female,Pune,High School,Operations,Full-time,High,Phone,579837,28,0
+959,59,Male,Bengaluru,Diploma,HR,Full-time,Medium,Laptop,864737,0,0
+960,35,Female,Mumbai,,Sales,Contract,Low,Printer,743229,25,1
+961,24,Male,Kolkata,Master,HR,Full-time,High,Mouse,1305553,22,0
+962,35,Male,Haveri,PhD,Finance,Full-time,Low,Camera,1406944,34,0
+963,54,Female,Pune,High School,Finance,Full-time,Low,Phone,339459,1,0
+964,27,Female,Chennai,Bachelor,Marketing,Intern,High,Camera,933701,34,1
+965,58,Male,Mumbai,Diploma,IT,Full-time,Low,Tablet,1785804,20,0
+966,43,Male,Haveri,Bachelor,Operations,Full-time,High,Keyboard,1586970,9,1
+967,43,Female,Haveri,Bachelor,Operations,Full-time,High,Printer,1465897,13,1
+968,31,Female,Mumbai,Bachelor,Sales,Part-time,Medium,Smartwatch,1370580,27,1
+969,57,Male,Hyderabad,Bachelor,Sales,Intern,High,Printer,187006,35,0
+970,19,Female,Hyderabad,Diploma,Marketing,Full-time,Low,Printer,1757903,11,0
+971,30,Male,Chennai,Bachelor,HR,Contract,High,Printer,1371005,35,1
+972,35,Female,Kolkata,Bachelor,Marketing,Full-time,Low,Smartwatch,1619376,22,0
+973,38,Female,Bengaluru,Diploma,HR,Part-time,Very High,Camera,1652411,6,1
+974,38,Male,Delhi,Master,Marketing,Full-time,Medium,Laptop,592366,21,0
+975,24,Male,Bengaluru,Bachelor,HR,Full-time,High,Headphones,202383,28,0
+976,27,Male,Pune,Master,Marketing,Part-time,Medium,Smartwatch,1247676,1,1
+977,22,Female,Pune,Bachelor,Marketing,Full-time,Medium,Camera,923543,2,0
+978,42,Other,Kolkata,Master,HR,Full-time,Medium,Mouse,213279,0,1
+979,33,Male,Hyderabad,Master,Sales,Contract,High,Mouse,618710,20,1
+980,42,Female,Mumbai,Master,Finance,Intern,Very High,Headphones,1785593,2,1
+981,43,Female,Chennai,Bachelor,HR,Full-time,Low,Printer,768659,33,0
+982,48,Female,Bengaluru,Bachelor,Sales,Part-time,Low,Phone,602830,4,0
+983,41,Male,Pune,High School,Operations,Contract,Medium,Headphones,1240374,2,1
+984,45,Female,Pune,Bachelor,IT,Full-time,Medium,Printer,1256968,9,1
+985,43,Male,Haveri,High School,Operations,Contract,Very High,Printer,718010,27,1
+986,46,Female,Delhi,Diploma,Operations,Full-time,Very High,Mouse,1555629,32,1
+987,44,Other,Delhi,High School,Sales,Contract,Very High,Headphones,1120099,9,1
+988,31,Female,,Bachelor,Sales,Full-time,Medium,Mouse,439952,18,1
+989,28,Male,Chennai,Diploma,Finance,Full-time,Medium,Mouse,706469,27,1
+990,51,Female,Chennai,Bachelor,IT,Full-time,High,Camera,1553565,28,1
+991,32,Female,Haveri,Master,Sales,Full-time,Medium,Laptop,324712,5,0
+992,41,Male,Haveri,Master,Marketing,Contract,High,Smartwatch,199837,30,1
+993,26,Male,Mumbai,Bachelor,HR,Intern,Medium,Monitor,1243532,31,0
+994,36,Male,Delhi,Bachelor,Marketing,Full-time,Medium,Camera,896003,26,1
+995,40,Female,Hyderabad,Bachelor,Marketing,Full-time,Very High,Mouse,589588,18,1
+996,44,Male,Delhi,Bachelor,Marketing,Full-time,Medium,Keyboard,944701,14,1
+997,40,Male,Bengaluru,Bachelor,Finance,Full-time,Very High,Laptop,477406,32,1
+998,33,Male,Haveri,Diploma,Finance,Full-time,Medium,Keyboard,786027,31,1
+999,59,Female,Pune,PhD,Finance,Contract,Low,Smartwatch,558924,18,0
+1000,40,Male,Hyderabad,High School,Operations,Contract,Medium,Keyboard,1129943,26,1
